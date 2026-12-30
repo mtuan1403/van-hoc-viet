@@ -1,6 +1,8 @@
 # van-hoc-viet
 
-**Bảy skill để AI viết tiếng Việt cho ra văn Việt**: truyện, thơ, ký, kịch, cổ tích, văn dịch, phê bình. Chạy trên Claude Code, Codex, Cursor và những agent đọc được Agent Skills.
+**Tiếng Việt** · [English](README.en.md)
+
+**Bảy skill giúp AI viết tiếng Việt đúng văn phong từng thể loại**: truyện, thơ, ký, kịch, văn dân gian và trung đại, văn dịch, phê bình. Dùng với Claude Code, Codex, Cursor và các agent hỗ trợ Agent Skills.
 
 [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-MIT-2c2f7c)](LICENSE)
 
@@ -8,15 +10,28 @@
 npx skills add mtuan1403/van-hoc-viet --skill '*' -g -a claude-code
 ```
 
-[Bảy skill](#bảy-skill) · [Ví dụ](#ví-dụ) · [Dùng thử](#dùng-thử) · [Cài đặt](#cài-đặt) · [Cách hoạt động](#cách-hoạt-động) · [Nguồn và giới hạn](#nguồn-và-giới-hạn) · [English](#english)
+[Dựa trên nguồn nào](#dựa-trên-nguồn-nào) · [Bảy skill](#bảy-skill) · [Ví dụ](#ví-dụ) · [Dùng thử](#dùng-thử) · [Cài đặt](#cài-đặt) · [Cách hoạt động](#cách-hoạt-động) · [Nguồn và giới hạn](#nguồn-và-giới-hạn) · [Đóng góp](#đóng-góp)
 
-## Vì sao có bộ này
+## Bộ này làm gì
 
-Nhờ AI kể một chuyện cổ tích, nhiều khi nhận về một bài báo có ông Bụt. Mẹ con, vợ chồng, chủ nợ với con nợ đều "tôi" với "bạn". Ai buồn cũng "mỉm cười một cách buồn bã". Đọc thì hiểu cả, chỉ là chẳng ai nói tiếng Việt như thế.
+AI viết văn tiếng Việt hay mắc ba lỗi: câu nghe như dịch từ tiếng Anh, nhân vật xưng hô sai quan hệ, và thể loại nào cũng một giọng. Mỗi skill ở đây hướng dẫn agent viết đúng một nhóm thể loại: ngôi kể, xưng hô, vốn từ, nhịp câu, cách dựng bài và lỗi cần tránh. Có script soát luật thơ và lỗi văn xuôi.
 
-Thêm vài chữ cổ vào cũng không cứu được. Văn ra giọng hay không là ở chỗ ai gọi ai bằng gì, câu dừng lúc nào, chuyện gì kể ra và chuyện gì nuốt lại. Mỗi thể loại làm những việc ấy một cách, nên bộ này chia thành bảy skill, mỗi skill lo một mảng.
+## Dựa trên nguồn nào
 
-Bộ này cũng từng viết dở. Có truyện nhờ nó viết, chữ "hắn" lặp dày tới mức đọc phát bực. Giờ script đi kèm đếm cả những chữ như thế.
+Hướng dẫn được soạn từ **155 nguồn**: 148 bài nghiên cứu và luận án, 7 bài báo, phỏng vấn và trang web. Phần lớn bài nghiên cứu lấy từ tạp chí của Đại học Sư phạm TP.HCM (38), Đại học Quốc gia Hà Nội (23), Đại học Huế (19) và cổng tạp chí VJOL (24).
+
+Các tác giả và tác phẩm được những nguồn này phân tích:
+
+| Mảng | Tác giả, tác phẩm |
+|---|---|
+| Truyện | Nam Cao (*Chí Phèo*), Vũ Trọng Phụng, Nguyễn Công Hoan, Thạch Lam (*Ngày mới*), Tô Hoài (*Dế Mèn phiêu lưu ký*), Thế Lữ, Sơn Nam, Nguyễn Minh Châu, Ma Văn Kháng, Nguyễn Nhật Ánh (*Tôi là Bêtô*), Nguyễn Ngọc Tư (*Cánh đồng bất tận*) |
+| Thơ | Nguyễn Du (*Truyện Kiều*), Hồ Xuân Hương, Lê Ngọc Hân (*Ai tư vãn*), Nguyễn Khuyến, Tú Xương, Xuân Diệu, Nguyễn Bính, Hàn Mặc Tử, Thanh Thảo |
+| Ký | Nguyễn Tuân (*Cô Tô*), Vũ Bằng, Tô Hoài, Nguyễn Huy Tưởng |
+| Sân khấu | Lưu Quang Vũ (*Hồn Trương Ba, da hàng thịt*), Viễn Châu, chèo, hát bội Bình Định |
+| Dân gian và trung đại | Ca dao, cổ tích, sử thi Ê Đê, Mo Mường, *Bình Ngô đại cáo*, *Hoàng Lê nhất thống chí* |
+| Dịch | *Harry Potter* (bản Lý Lan), *Đại gia Gatsby*, *Cuốn theo chiều gió*, *Hoàng tử bé*, *Người ăn chay* |
+
+Skill học kỹ thuật qua các bài phân tích, không chép tác phẩm; hồ sơ chỉ dẫn vài câu ngắn để giải thích. Hồ sơ còn nói tới những tác giả khác, như Nguyễn Huy Thiệp và Hoàng Phủ Ngọc Tường, chủ yếu theo hiểu biết chung; những chỗ đó có dấu ◇. Danh sách đầy đủ ở [nguon.md](chung/nguon.md), giới hạn ở [cuối trang](#nguồn-và-giới-hạn).
 
 ## Bảy skill
 
@@ -36,7 +51,7 @@ Mấy đoạn dưới đây đều viết mới để làm mẫu, không chép c
 
 ### Một cảnh, ba giọng
 
-Mẹ gọi điện, hỏi con Tết này có về không. Nhà nào cũng có cuộc gọi ấy, mỗi miền hỏi một kiểu.
+Cùng một chuyện: mẹ gọi điện hỏi con Tết có về không.
 
 **Miền Bắc** hỏi vòng, điều muốn nói để tới cuối:
 
@@ -162,7 +177,7 @@ Mẹ gọi điện, hỏi con Tết này có về không. Nhà nào cũng có cu
 
 ## Dùng thử
 
-Cài xong, mở một phiên mới rồi nói như nói với người. Biết tới đâu nói tới đó, agent tự tìm skill hợp:
+Cài xong, mở phiên mới rồi nói điều bạn muốn. Agent tự chọn skill:
 
 | Bạn mới có | Thì nói |
 |---|---|
@@ -190,7 +205,7 @@ Máy cần có Node.js. Lệnh này cài cả bảy skill:
 npx skills add mtuan1403/van-hoc-viet --skill '*' -g -a claude-code
 ```
 
-Chỉ làm thơ thì cài mỗi skill thơ. Skill nào cũng mang đủ đồ nghề, đứng một mình vẫn chạy:
+Cài một skill. Mỗi skill có đủ tài liệu để chạy riêng:
 
 ```bash
 npx skills add mtuan1403/van-hoc-viet --skill van-hoc-tho -g -a claude-code
@@ -237,9 +252,9 @@ Có `-g` thì skill dùng được ở mọi dự án, bỏ `-g` thì chỉ tron
 ## Cách hoạt động
 
 1. **Chọn hồ sơ.** Agent xem bạn muốn thể loại nào, thời nào, tiếng vùng nào, rồi chỉ mở đúng hồ sơ cần cho bài ấy.
-2. **Lấy giọng.** Chưa viết vội. Agent định trước ai gọi ai bằng gì, dùng lớp từ nào, câu dài hay ngắn.
+2. **Lấy giọng.** Trước khi viết, agent định trước ai gọi ai bằng gì, dùng lớp từ nào, câu dài hay ngắn.
 3. **Viết, rồi đọc lại.** Viết thẳng bằng tiếng Việt, không dịch từ ý tiếng Anh. Xong thì soát từng câu, soát cả những lỗi mà thể loại ấy hay mắc.
-4. **Chạy script.** Thơ thì dò vần, dò bằng trắc. Văn xuôi thì tìm chữ lặp và câu còn mùi dịch.
+4. **Chạy script.** Thơ thì dò vần, dò bằng trắc. Văn xuôi thì tìm chữ lặp và câu nghe như văn dịch.
 
 Skill nào cũng mang theo ba tài liệu nền: [tiếng Việt](chung/tieng-viet.md) (xưng hô, thanh điệu, từ láy, tiểu từ, tiếng vùng), [kỹ thuật văn xuôi](chung/ky-thuat.md) và [luật thơ](chung/tho-luat.md).
 
@@ -260,11 +275,11 @@ Tệp thơ chỉ để câu thơ, bỏ nhan đề ra. Script đoán từ láy th
 
 ## Nguồn và giới hạn
 
-[nguon.md](chung/nguon.md) ghi 155 nguồn, phần lớn là bài nghiên cứu văn học và ngôn ngữ, kèm mức đã đọc từng bài: 27 bài đọc nội dung, 117 bài đọc tóm tắt, kết luận và đoạn liên quan, 11 bài chỉ đọc tóm tắt hoặc trang thông tin.
+[nguon.md](chung/nguon.md) ghi mức đã đọc của từng nguồn: 27 bài đọc nội dung, 117 bài đọc tóm tắt, kết luận và đoạn liên quan, 11 bài chỉ đọc tóm tắt hoặc trang thông tin.
 
 Chỗ nào trong hồ sơ có dấu ◇ là hiểu biết chung, chưa dò lại với nghiên cứu nào, xin đừng trích như kết quả nghiên cứu. Hát nói, thơ mạng, truyện mạng còn mỏng nguồn; đầu tệp nguồn có ghi đủ các mảng như vậy.
 
-Có skill thì văn hay hơn bao nhiêu? Chưa biết. Chưa có kết quả so sánh nào giữa bài có skill và bài không.
+Chưa có kết quả so sánh giữa bài viết có skill và không có skill.
 
 Nhờ viết lối Thạch Lam thì được một truyện *theo văn phong* Thạch Lam. Khi đăng, xin ghi đúng như thế, đừng để người đọc tưởng là văn của ông.
 
@@ -285,16 +300,6 @@ Phần dùng chung thì sửa trong `chung/`, xong chạy lệnh này để ché
 ```bash
 python3 scripts/dong_bo.py
 ```
-
-## English
-
-**Seven agent skills that help AI write Vietnamese that sounds Vietnamese**: fiction, poetry, essays and memoir, stage, folk and classical prose, translation into Vietnamese, and criticism. Install them with the command at the top, then ask in English or Vietnamese:
-
-```text
-write a Vietnamese folk tale about a bamboo tree
-```
-
-A script checks rhyme and tone rules in verse. The guidance draws on 155 listed sources, most of them read in part; unsourced advice is marked ◇. The skill files are in Vietnamese. Nobody has yet published a comparison of writing with and without the skills.
 
 ## Giấy phép
 
