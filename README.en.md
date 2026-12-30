@@ -53,7 +53,7 @@ The skills learn technique from these analyses and do not copy the works; the gu
 
 Each prompt was sent word for word to the same model (Claude Opus 5.6) with the same settings, once without the skills installed and once with them. Each side ran exactly once, and the output is printed as it came, with no retries and no edits. The prompts were in Vietnamese and ended with "Output only the piece, no explanation."
 
-Three of the seven pairs are shown here, with the meaning in English under the first two. [All seven are in the Vietnamese README](README.md#không-skill-và-có-skill), including folk tale and criticism, where the two versions came out close.
+Three of the seven pairs are shown here, with the meaning in English under the first two. [All seven are in the Vietnamese README](README.md#không-skill-và-có-skill).
 
 #### Fiction
 
@@ -64,8 +64,6 @@ Three of the seven pairs are shown here, with the meaning in English under the f
 | Điện thoại reo lúc Tư còn lui cui trong xưởng.<br><br>"Tết này bây có dìa hông con?"<br><br>"Dạ… chắc hông má ơi. Vé mắc quá, với lại chủ kêu tăng ca."<br><br>Đầu dây bên kia im re, chỉ nghe tiếng gà cục tác sau hè.<br><br>"Ờ, hông dìa thì thôi, mần ráng giữ sức nghen. Má hỏi chừng vậy thôi hà."<br><br>Rồi má nói lảng qua chuyện nồi thịt kho, chuyện cây mai ba lặt lá hồi rằm, năm nay nụ nhiều dữ lắm.<br><br>"Má gói bánh tét chưa?"<br><br>"Rồi. Có đòn chuối, để dành cho bây đó."<br><br>Tư quẹt mắt, ngó tờ lịch.<br><br>"Má, để con dìa. Trễ gì cũng dìa."<br><br>"Thiệt hông đó? Ông ơi, thằng Tư nó dìa!" | Hăm ba, má gọi. Má hỏi bển mưa hông, rồi khoe con vịt xiêm bữa nay lội hết nổi, mập quá trời mập.<br><br>Tôi nói dạ, chắc Tết này xưởng tăng ca, người ta trả gấp ba lận má.<br><br>Đầu dây bên kia nghe tiếng ghe chạy ngang, xa dần, tắt hẳn. Má nói ờ, gấp ba thì ham chớ. Vậy thôi, để má kêu thằng Út khỏi giăng mùng nhà trên.<br><br>– Giăng chi sớm vậy má?<br><br>– Ờ, thì giăng thử coi có lủng chỗ nào hông.<br><br>Rồi má biểu cúp đi, tốn tiền. Mà má quên bấm tắt. Tôi nghe tiếng dép lẹp xẹp ra sau hè, tiếng má rầy con vịt:<br><br>– Ăn đi, còn lâu mới tới bây. |
 | *Mother asks outright. Tư says probably not: tickets are dear and the boss wants overtime. She says never mind, then talks about the braised pork and the apricot tree full of buds. She has saved him a banana rice cake. He wipes his eyes: "Mum, I'm coming. However late, I'm coming." "Really? Husband, Tư is coming home!"* | *Mother calls and boasts how fat the duck has got. I say the factory is paying triple over Tết. She says triple is tempting, and that she will tell Út not to hang the mosquito net in the front room. "Why hang it so early?" "Oh, just to check for holes." She forgets to hang up, and I hear her scolding the duck: "Eat up, it's a long while yet before your turn."* |
 
-**What differs:** Without the skill, the mother asks, the son changes his mind and the ending is happy. With it, she never asks: the duck and the net tell the reader she had been getting ready.
-
 #### Poetry
 
 **Prompt:** Write four lines of lục bát (six-eight verse) about a former love getting married.
@@ -75,8 +73,6 @@ Three of the seven pairs are shown here, with the meaning in English under the f
 | Em đi pháo đỏ rợp đường,<br>Anh về gom lại mùi hương cuối mùa.<br>Câu thề ngày ấy như đùa,<br>Đò sang bến khác, gió lùa bến xưa. | Hôm em xe cưới qua cầu<br>Anh ra tưới nốt giàn trầu trước sân<br>Mẹ anh đếm lá tần ngần<br>Rồi đem biếu hết xóm gần, xóm xa. |
 | *You left, red firecrackers covering the road; I came home and gathered the last scent of the season. The vow of those days seems a joke now; the ferry has gone to another landing, and wind blows through the old one.* | *The day your wedding car crossed the bridge, I went out and finished watering the betel vine in the yard. My mother counted the leaves, lost in thought, then gave them all away to the neighbours, near and far.* |
 
-**What differs:** Both rhyme correctly. The first uses stock images of lost love. The second tells one small event: betel leaves are a wedding gift, and these are no longer needed.
-
 #### Translation
 
 **Prompt:** Translate this passage into Vietnamese: "You're late," said Grandma, not looking up from her knitting. "I know. I'm sorry," I said. "Your soup is cold." She pushed the bowl towards me anyway. It was not cold at all. She must have warmed it three times.
@@ -85,9 +81,7 @@ Three of the seven pairs are shown here, with the meaning in English under the f
 |---|---|
 | – Con về muộn đấy. – Bà nói, mắt vẫn không rời mấy mũi đan.<br><br>– Con biết ạ. Con xin lỗi bà. – Tôi nói.<br><br>– Súp của con nguội rồi.<br><br>Nói vậy nhưng bà vẫn đẩy bát súp về phía tôi. Súp chẳng nguội chút nào. Hẳn là bà đã hâm lại đến ba lần. | "Về muộn thế," bà nói, mắt không rời mấy mũi len đang đan.<br><br>"Cháu biết ạ. Cháu xin lỗi bà."<br><br>"Xúp nguội rồi đấy."<br><br>Nói vậy nhưng bà vẫn đẩy bát xúp về phía tôi. Xúp chẳng nguội chút nào. Chắc bà đã hâm đi hâm lại đến ba lần. |
 
-**What differs:** The first keeps every "she said" and "I said". The second drops "I said", since the dialogue already shows who is speaking, and uses the pair *bà – cháu* (grandmother – grandchild).
-
-Seven prompts run once each are a sample, not proof that the skills always write better. The "What differs" notes are the maintainer's own; read both columns and judge for yourself.
+Seven prompts run once each are a sample, not proof that the skills always write better. Read both columns and judge for yourself.
 
 ### One scene, three regions
 
