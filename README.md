@@ -6,7 +6,15 @@ Skill cho AI agent viết tiếng Việt theo **văn phong của từng thể lo
 
 ## Cài đặt
 
-Với Claude Code:
+Với Claude Code (cần Node.js):
+
+```bash
+npx skills add mtuan1403/van-hoc-viet -g -a claude-code
+```
+
+`-g` cài cho mọi dự án; bỏ `-g` thì chỉ cài vào thư mục hiện tại. Lệnh dùng [skills](https://github.com/vercel-labs/skills), trình cài skill mã nguồn mở của Vercel, có gửi số liệu sử dụng ẩn danh; đặt `DISABLE_TELEMETRY=1` ở đầu lệnh để tắt.
+
+Không có Node.js thì dùng git:
 
 ```bash
 git clone https://github.com/mtuan1403/van-hoc-viet.git ~/.claude/skills/van-hoc-viet
