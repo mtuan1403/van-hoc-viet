@@ -212,6 +212,8 @@ def van_xuoi(text):
     print(f"Có thể là từ láy: {sum(lay.values())} lượt: {gop(lay, 20)}")
     print(f"Tiểu từ cuối câu: {gop(cuoi)}")
     print(f"Từ xưng gọi (đếm theo mặt chữ): {gop(Counter(t for t in tieng if t in XUNG_HO))}")
+    if xung := Counter(t for t in tieng if t in XUNG_HO).most_common(1):
+        print(f"Từ xưng gọi dày nhất: {xung[0][0]}, {1000 * xung[0][1] / len(tieng):.0f} lần mỗi 1.000 tiếng")
     print(f"Dấu vết văn dịch: {gop(Counter({k: n for k, p in VAN_DICH.items() if (n := len(re.findall(p, thap)))}))}")
     print(f"Kiểu mở câu lặp từ 3 lần: {gop(Counter({k: v for k, v in mo.items() if v > 2}))}")
 

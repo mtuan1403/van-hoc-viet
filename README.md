@@ -57,10 +57,11 @@ Chỉ đưa đề tài thì agent tự chọn thể loại và giọng, rồi gh
 | [Thơ hiện đại](references/04-tho-hien-dai.md) | Thơ mới, kháng chiến, hậu chiến, đương đại, thơ mạng |
 | [Hồi ký, nhật ký](references/05-hoi-ky-nhat-ky.md) | Tự truyện, hồi ký, nhật ký chiến tranh |
 | [Tiểu thuyết sau 1975](references/06-tieu-thuyet-sau-1975.md) | Hậu chiến, miền Tây, tuổi học trò, kinh dị, trinh thám, lịch sử |
-| [Tản văn, du ký](references/07-tan-van-du-ky.md) | Tản văn, tạp văn, du ký |
+| [Tản văn, du ký](references/07-tan-van-du-ky.md) | Tản văn, tạp văn, du ký, tự sự đời thường |
 | [Kịch, sân khấu](references/08-kich-san-khau.md) | Kịch nói, chèo, tuồng, cải lương |
 | [Phê bình, khảo cứu](references/09-phe-binh-khao-cuu.md) | Phê bình, văn học sử, phong tục, triết luận |
 | [Văn học dịch](references/10-van-hoc-dich.md) | Phương Tây, Trung Hoa, kiếm hiệp, Nhật Bản |
+| [Harry Potter bản Lý Lan](references/11-harry-potter-ly-lan.md) | Truyện phép thuật thiếu nhi: đặt tên, thần chú, xưng hô |
 
 ## Cài đặt
 
@@ -124,8 +125,8 @@ Tệp thơ chỉ gồm các câu thơ, không kèm nhan đề. Từ láy đượ
 
 ## Nguồn và giới hạn
 
-- **Nguồn.** [nguon.md](references/nguon.md) liệt kê 89 nguồn kèm mức đã đọc: 23 bài đọc nội dung, 64 bài đọc tóm tắt, kết luận và đoạn liên quan, 2 bài chỉ đọc tóm tắt.
-- **Chỗ chưa có nguồn.** Dấu ◇ trong hồ sơ là hiểu biết chung, chưa đối chiếu với nghiên cứu; đừng trích như kết quả nghiên cứu. Các mảng còn mỏng nguồn, như tuồng, tản văn, trinh thám và thơ mạng, được ghi ở đầu tệp nguồn.
+- **Nguồn.** [nguon.md](references/nguon.md) liệt kê 110 nguồn kèm mức đã đọc: 27 bài đọc nội dung, 80 bài đọc tóm tắt, kết luận và đoạn liên quan, 3 bài chỉ đọc tóm tắt.
+- **Chỗ chưa có nguồn.** Dấu ◇ trong hồ sơ là hiểu biết chung, chưa đối chiếu với nghiên cứu; đừng trích như kết quả nghiên cứu. Các mảng còn mỏng nguồn, như tuồng, truyện thơ dân tộc và thơ mạng, được ghi ở đầu tệp nguồn.
 - **Hiệu quả.** Chưa có kết quả so sánh bài viết có skill và không có skill.
 - **Văn phong, không phải tác phẩm.** Skill mượn kỹ thuật và viết câu mới. Hãy ghi bài là "theo văn phong" một tác giả, đừng giới thiệu như văn của chính tác giả đó.
 - **Cách soạn.** Nội dung được soạn với sự hỗ trợ của Claude.
@@ -142,7 +143,7 @@ Thấy chỗ sai, câu văn gượng hoặc có nguồn tốt hơn, mời [mở 
 /van-hoc-viet write a Vietnamese folk tale about a bamboo tree
 ```
 
-It covers ten genre groups, backed by 89 listed sources, and includes a script that checks rhyme and tone rules in verse. The skill files are in Vietnamese. No comparison of its output with and without the skill has been published yet.
+It covers eleven genre groups, backed by 110 listed sources, and includes a script that checks rhyme and tone rules in verse. The skill files are in Vietnamese. No comparison of its output with and without the skill has been published yet.
 
 ## Giấy phép
 

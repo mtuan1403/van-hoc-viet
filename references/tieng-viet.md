@@ -140,3 +140,17 @@ Chọn một vùng rồi giữ. Chỉ thay **tiểu từ, từ hỏi, từ chỉ
 - Nói chung lời Bắc hay vòng và ý nhị; Trung, Nam thẳng hơn [1].
 - Lối cân bằng trong văn xuôi Nam Bộ: **lời kể gần tiếng phổ thông, lời thoại đậm tiếng vùng** [47]. Muốn đậm hơn thì để lời kể cũng nói giọng vùng, như Sơn Nam, Nguyễn Ngọc Tư.
 - "Hắn" ở miền Trung là từ chỉ người bình thường, không khinh như ở Bắc ◇.
+
+## 8. Tiếng Anh trong câu Việt
+
+Người Việt chêm tiếng Anh theo hai kiểu: **cài một từ** vào câu Việt, hoặc **đổi hẳn sang** một mệnh đề Anh; ở nhóm sinh viên được khảo sát, phần lớn làm thế vì thói quen [111]. Báo mạng cũng mượn tạm từ Anh khi viết tiếng Việt [113]. Cách dùng ◇:
+
+| Trường hợp | Làm |
+|---|---|
+| Tên riêng, thương hiệu, lệnh, mã | Để nguyên |
+| Từ nghề mà người trong nghề nói hằng ngày (app, bug, deadline) | Giữ nếu **người kể** là người trong nghề; mỗi đoạn một hai từ |
+| Đã có từ Việt thường dùng (feedback, team, share) | Dùng từ Việt: góp ý, nhóm, chia sẻ |
+| Cả mệnh đề tiếng Anh | Chỉ trong lời thoại của người nói đúng kiểu ấy |
+| Truyện trước 1975, dân gian, trung đại | Không có; tiếng Pháp bồi cho đô thị 1930 |
+
+Thử: thay từ Anh bằng từ Việt, đọc to. Nghe vẫn tự nhiên thì dùng từ Việt.

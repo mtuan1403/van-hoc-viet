@@ -1,6 +1,6 @@
 # 4. Thơ hiện đại và đương đại
 
-Luật thể ở [tho-luat.md](tho-luat.md). Mã nguồn ở [nguon.md](nguon.md), ◇ là hiểu biết chung.
+Luật thể ở [tho-luat.md](tho-luat.md). Mã nguồn ở [nguon.md](nguon.md), ◇ và các dòng **Cách làm**, **Tiếng Việt** không có mã là hiểu biết chung.
 
 ## Thơ mới (1932–1945)
 
@@ -16,6 +16,8 @@ Luật thể ở [tho-luat.md](tho-luat.md). Mã nguồn ở [nguon.md](nguon.md
 | Thế Lữ | Kịch tính, cảnh tiên và rừng thẳm; tám chữ hùng ◇ |
 | Lưu Trọng Lư | Mơ màng, nhạc trước ý, câu bỏ lửng ◇ |
 
+- **Cách làm**: bắt đầu bằng một câu nói thật ("tôi đứng", "em về"), đẩy một giác quan sang giác quan khác, rồi ngắt dòng ở chỗ hụt.
+- **Tiếng Việt**: *tôi, em, ta, lòng tôi*; hư từ đời thường ngay trong thơ (*là, thì, rồi, mà*) làm câu thành lời nói; láy một chữ mỗi khổ. Nguyễn Bính: *thầy, u, chị, em*, chữ nhà quê.
 - **Bẫy**: "sầu, mộng, úa, liễu" mỗi câu một chữ; vần kêu mà ý đứng yên.
 
 Bảy chữ, giọng ngỡ ngàng:
@@ -45,6 +47,8 @@ Lục bát chân quê:
 | Xuân Quỳnh | Năm chữ, giọng đàn bà yêu và lo; hỏi mà tự trả lời |
 | Nguyễn Khoa Điềm | Tự do, dòng dài, chất liệu ca dao, luận bằng "Đất Nước" thường ngày |
 
+- **Cách làm**: đi từ vật cầm trên tay (áo, bếp, võng) ra đồng đội, rồi mới tới đất nước. Chỗ hùng tựa vào một chi tiết đói rét.
+- **Tiếng Việt**: *đồng chí, anh, mình, ta, bầm, mế*; tên đất thật; khẩu ngữ lính (*ừ thì, chưa có… thì…*); Hán-Việt chỉ cho khoảnh khắc trang nghiêm.
 - **Bẫy**: khẩu hiệu có vần; lính nào cũng cười ha ha.
 
 > Đồng chí ngủ đi, tôi gác thay
@@ -56,6 +60,8 @@ Lục bát chân quê:
 
 - Từ "ta" về "tôi"; đời thường, mất mát riêng, đối thoại trong thơ, giọng nói [50].
 - **Nguyễn Duy**: lục bát bụi, tếu mà xót, ca dao và chữ chợ búa [50]. **Thanh Thảo**: trường ca, tự do, hình ảnh nhảy cóc ◇. **Ý Nhi**: tiết chế, lạnh, người đàn bà ngồi với việc nhỏ ◇.
+- **Cách làm**: đặt chữ lớn của thời trước (*huân chương, chiến thắng*) cạnh việc cơm áo; để hai thứ tự nói.
+- **Tiếng Việt**: khẩu ngữ, tiếng chợ (*bụi, xịn, lơ mơ*), thành ngữ bẻ; *tôi* thay *ta*; lục bát xuống dòng gãy.
 - **Bẫy**: than thở; quên cái cười.
 
 > Người về không có huân chương
@@ -69,6 +75,8 @@ Lục bát chân quê:
 - **Nguyễn Quang Thiều** ◇: câu dài, làng quê thành huyền thoại, hình ảnh siêu thực nghiêm trang.
 - **Vi Thùy Linh**: "Em – Anh" viết hoa, thân thể và khát khao nói thẳng, mệnh lệnh, điệp khúc [51].
 - **Phan Huyền Thư** ◇: chua, cắt chữ, giễu.
+- **Cách làm**: một hình ảnh lạ rồi kể nó như chuyện thường, không giải nghĩa. Xuống dòng tại chỗ nghĩa đổi hướng.
+- **Tiếng Việt**: từ thường, chữ thường, ít láy, ít tính từ cảm xúc; tiếng Anh, tên thương hiệu chỉ khi là vật trong cảnh.
 - **Bẫy**: xuống dòng tùy tiện; trừu tượng chồng trừu tượng.
 
 > Người đàn bà gánh nước đi qua giấc ngủ của làng
@@ -83,6 +91,9 @@ Lục bát chân quê:
 
 - Nói với "bạn", với "người từng thương". Dòng dài như thở dài, ngôn ngữ nói, điệp "có những…", "rồi sẽ…". Mỗi khổ có một câu trích được.
 - Muốn hay hơn mặt bằng: thay một lời khuyên bằng một cảnh có đồ vật.
+
+- **Cách làm**: chọn một khuôn mở, lặp ba lần với ba cảnh có thật; câu trích được đặt sau cảnh, không đặt trước.
+- **Tiếng Việt**: *người ta, mình, ai đó*; *rồi, vẫn, thôi, từng*; tránh *thanh xuân, bình yên, tổn thương, vỡ vụn* vì đã mòn.
 
 > Có những người thương nhau đến mức
 > thuộc cả cách người kia để dép trước cửa

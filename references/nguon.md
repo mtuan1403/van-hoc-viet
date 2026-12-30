@@ -8,7 +8,7 @@ Mã trong ngoặc vuông ở các hồ sơ trỏ về đây.
 - **◇** trong hồ sơ: hiểu biết chung của người soạn, chưa đối chiếu với bài nghiên cứu. Đừng trích ◇ như kết quả nghiên cứu.
 - Mục ghi “Bài về…” là mô tả nội dung, không phải nhan đề nguyên văn.
 
-Phần còn thiếu nguồn: truyện thơ dân tộc, tuồng, tản văn, trinh thám, thơ mạng, Hoàng Phủ Ngọc Tường, Kim Lân, Ngô Tất Tố, Nguyễn Khải, Võ Quảng, văn dịch Kim Dung và Nhật Bản.
+Phần còn thiếu nguồn: truyện thơ dân tộc, tuồng, thơ mạng, Hoàng Phủ Ngọc Tường, Kim Lân, Ngô Tất Tố, Nguyễn Khải, văn dịch Kim Dung và Nhật Bản. Các dòng **Cách làm** và **Tiếng Việt** trong hồ sơ phần lớn là ◇: người soạn rút từ đặc điểm thể loại, chỉ chỗ có mã mới là điều nghiên cứu hoặc tác giả nói.
 
 Mọi ví dụ trong khung trích ở các hồ sơ do người soạn viết, không phải trích tác phẩm, trừ chỗ ghi rõ.
 
@@ -136,6 +136,34 @@ Mọi ví dụ trong khung trích ở các hồ sơ do người soạn viết, k
 
 - **[79]** B. Vu Van Dai (2022). Le Petit Prince de Saint-Exupéry et ses traductions vietnamiennes. [Liên kết](https://usv.ro/fisiere_utilizator/file/atelierdetraduction/arhive/2022/38/act/AT%2038%20II.2%20Vu%20Van%20Dai%20%28Vietnam%29%20%E2%80%93%20Le%20Petit%20Prince%20de%20Saint-Exup%C3%A9ry%20et%20ses%20traductions%20vietnamiennes.pdf)
 - **[80]** B. Phan Tuấn Anh (2018). Dịch thuật chủ nghĩa hiện thực huyền ảo ở Việt Nam: những thành tựu và điểm nhấn. [Liên kết](https://jos.hueuni.edu.vn/index.php/hujos-ssh/article/download/5034/484/14385)
+
+- **[98]** B. VnExpress. Trịnh Lữ, kẻ tài hoa (phỏng vấn). [Liên kết](https://vnexpress.net/trinh-lu-ke-tai-hoa-2141593.html)
+
+## 11. Harry Potter bản Lý Lan
+
+- **[93]** B. Trieu Thu Hang (2018). Bài về cách dịch tên riêng trong Harry Potter tập 1. [Liên kết](https://js.vnu.edu.vn/FS/article/view/4245/3950)
+- **[94]** C. Trần Thị Kiều My, Hoàng Thị Linh Giang (2025). Bài về chiến lược dịch danh từ riêng trong Harry Potter và Hoàng Tử Lai. [Liên kết](https://vjol.info.vn/nnvh/article/view/122074)
+- **[95]** A. CJVlang. Harry Potter in Chinese, Japanese and Vietnamese: trang đối chiếu tên, thần chú, chơi chữ của một người nghiên cứu độc lập, không phải bài bình duyệt. [Liên kết](https://www.cjvlang.com/Hpotter/)
+- **[96]** A. VnExpress (2007). Lý Lan thích nhân vật ma trong Harry Potter (phỏng vấn). [Liên kết](https://vnexpress.net/ly-lan-thich-nhan-vat-ma-trong-harry-potter-1894626.html)
+- **[97]** A. VnExpress. Lý Lan, người đàn bà hồn nhiên với chữ. [Liên kết](https://vnexpress.net/giai-tri/ly-lan-nguoi-dan-ba-hon-nhien-voi-chu-2140330.html)
+- **[99]** B. Tia Chớp. Harry Potter và sự xuất sắc trong văn phong dịch của Lý Lan: bài của người đọc, không phải nghiên cứu. [Liên kết](https://www.tiachops.com/blogs/thong-tin-cap-nhat-moi-nhat/harry-potter-su-xuat-sac-trong-van-phong-dich-cua-ly-lan)
+- **[100]** A. VnExpress. Nhà văn Lý Lan: Dịch Harry Potter là một cách xả hơi (phỏng vấn). [Liên kết](https://vnexpress.net/nha-van-ly-lan-dich-harry-potter-la-mot-cach-xa-hoi-1877441.html)
+- **[101]** B. RFA (2007). Nhà văn nữ Lý Lan, một cây viết có sức sáng tác đa dạng, phần 1. [Liên kết](https://www.rfa.org/vietnamese/in_depth/LyLanAdiversifiedFemaleWriter_MLam-20070617.html)
+
+## Bổ sung cho nhiều thể loại
+
+- **[102]** B. Nguyễn Thị Thanh Huyền (2020). Nguyên tắc đối thoại trong tản văn Việt Nam đầu thế kỷ XXI. [Liên kết](https://vjol.info.vn/index.php/otn/article/download/62120/52226/)
+- **[103]** B. Nguyễn Thị Kiều Hương (2023). Bài về đọc hiểu tản văn và tùy bút theo đặc trưng thể loại. [Liên kết](https://doi.org/10.34238/tnu-jst.9049)
+- **[104]** B. Nguyễn Thế Bắc (2020). Đặc điểm nghệ thuật truyện trinh thám của Thế Lữ. [Liên kết](https://vjol.info.vn/khxhvn/article/view/72264)
+- **[105]** B. Nguyễn Thành Khánh (2016). Mẫu hình “căn phòng khóa kín” của Edgar Poe trong truyện trinh thám Vết tay trên trần. [Liên kết](https://jos.husc.edu.vn/UPLOADS/numbers/10/162_fulltext_1.Van%20-%20Khanh%20-%20Nguyen%20Thanh%20Khanh.pdf)
+- **[106]** B. Huỳnh Đức Thiện (2018). Tìm hiểu đặc trưng và giá trị của cải lương Nam Bộ. [Liên kết](https://vjol.info.vn/khxh/article/download/45445/36795/)
+- **[107]** B. Phạm Thị Minh Hiếu (2018). Đặc điểm truyện đồng thoại Võ Quảng. [Liên kết](https://dthujs.vn/index.php/dthujs/article/download/596/539/1061)
+- **[108]** B. Nguyễn Thị Thu Hà (2013). Mẫu đề trong ca dao. [Liên kết](https://vjol.info.vn/index.php/khxh/article/download/17305/15376/)
+- **[109]** B. Nguyễn Thị Đào (2018). Từ ngữ “chệch chuẩn” và những kết hợp tạo từ mới lạ trong hồi ký của Tô Hoài. [Liên kết](https://vjol.info.vn/index.php/vinhuni/article/download/44447/35862)
+- **[110]** B. Hoàng Thị Duyên (2015). Đặc trưng ngôn từ trong nhật ký Nguyễn Huy Tưởng. [Liên kết](https://vjol.info.vn/khxhvn/article/download/22687/19393/)
+- **[111]** B. Bùi Thị Thu Trang (2024). Hiện tượng trộn mã ngôn ngữ trong giao tiếp của sinh viên chuyên Anh Trường Đại học Thương mại. [Liên kết](https://jshou.edu.vn/houjs/article/download/517/400)
+- **[112]** B. Nguyễn Phi Thu Trang, Lương Thị Minh Huyền, Phùng Gia Thế (2025). Ngôn ngữ và giọng điệu trong tiểu thuyết Mình và Họ của Nguyễn Bình Phương. [Liên kết](https://sjsh.hpu2.edu.vn/index.php/journal/article/download/623/254/2295)
+- **[113]** B. Trần Văn Phước (2015). Từ ngữ tiếng Anh vay mượn tạm thời trong quá trình trộn mã trên một số báo mạng bằng tiếng Việt. [Liên kết](https://jst-ud.vn/jst-ud/article/download/3329/3329/7132)
 
 ## Luận án nên đọc thêm
 

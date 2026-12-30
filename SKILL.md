@@ -1,6 +1,6 @@
 ---
 name: van-hoc-viet
-description: Văn phong văn học Việt Nam theo thể loại. Dùng khi người dùng muốn viết, viết lại hoặc nhại một thể loại hay tác phẩm văn học Việt (cổ tích, ca dao, lục bát, hịch, truyện thơ Nôm, Đường luật, Thơ mới, truyện ngắn, tiểu thuyết, phóng sự, tùy bút, hồi ký, tản văn, kịch, chèo, cải lương, phê bình, văn dịch), hoặc muốn sửa một bài văn, bài thơ tiếng Việt cho ra chất văn. Also use for English requests to write in a Vietnamese literary style.
+description: Văn phong văn học Việt Nam theo thể loại. Dùng khi người dùng muốn viết, viết lại hoặc nhại một thể loại hay tác phẩm văn học Việt (cổ tích, ca dao, lục bát, hịch, truyện thơ Nôm, Đường luật, Thơ mới, truyện ngắn, tiểu thuyết, phóng sự, tùy bút, hồi ký, tản văn, kịch, chèo, cải lương, phê bình, văn dịch, truyện phép thuật kiểu Harry Potter bản Lý Lan), hoặc muốn sửa một bài văn, bài thơ tiếng Việt cho ra chất văn. Also use for English requests to write in a Vietnamese literary style.
 ---
 
 # Văn học Việt
@@ -11,7 +11,7 @@ Người dùng nêu **thể loại**, bạn viết ra đúng **văn phong** củ
 
 ### 1. Chốt đơn hàng
 
-Xác định: thể loại, thời đại, vùng tiếng (Bắc, Trung, Nam), độ dài, đề tài. Người dùng bỏ trống mục nào thì tự chọn theo hồ sơ thể loại rồi viết luôn. Chỉ hỏi lại khi hai cách hiểu dẫn tới hai bài khác hẳn nhau.
+Xác định: thể loại, thời đại, vùng tiếng (Bắc, Trung, Nam), độ dài, đề tài. Người dùng bỏ trống mục nào thì tự chọn theo hồ sơ thể loại rồi viết luôn. Chỉ hỏi lại khi hai cách hiểu dẫn tới hai bài khác hẳn nhau. Chuyện thật của người dùng (giới thiệu, bài đăng, hồi ký của họ): dùng đúng dữ kiện họ đưa, chỗ thiếu thì hỏi hoặc chừa `[…]`.
 
 Xong khi: chỉ ra được đúng một dòng trong bảng chọn dưới đây.
 
@@ -19,7 +19,7 @@ Xong khi: chỉ ra được đúng một dòng trong bảng chọn dưới đây
 
 Đọc mục thể loại trong hồ sơ ở bảng chọn **và** [tieng-viet.md](references/tieng-viet.md). Viết thơ, hoặc văn có xen thơ: đọc thêm [tho-luat.md](references/tho-luat.md). Viết văn xuôi hoặc kịch: đọc thêm [ky-thuat.md](references/ky-thuat.md) (nội tâm, tả, hồi hộp, lời thoại, nhịp).
 
-Xong khi: kể được năm nét của thể loại (điểm nhìn, câu, từ, cách dựng, bẫy).
+Xong khi: kể được năm nét của thể loại (điểm nhìn, câu, từ, cách dựng, bẫy), và đã chọn trình tự viết theo dòng **Cách làm**, vốn từ và xưng hô theo dòng **Tiếng Việt** của đúng mục ấy. Trang nền và hồ sơ khác nhau thì theo hồ sơ.
 
 ### 3. Lập bản nháp giọng
 
@@ -70,10 +70,11 @@ Lỗi luật thơ thì sửa cho hết, trừ chỗ cố ý phá luật và nói
 | Thơ mới, thơ kháng chiến, thơ sau 1975, thơ tự do, thơ mạng | [04-tho-hien-dai.md](references/04-tho-hien-dai.md) |
 | Tự truyện, hồi ký văn nghệ, hồi ký chính trị và quân sự, nhật ký chiến tranh | [05-hoi-ky-nhat-ky.md](references/05-hoi-ky-nhat-ky.md) |
 | Tiểu thuyết hậu chiến, đổi mới, miền Tây đương đại, tuổi học trò, kinh dị, trinh thám, lịch sử, dã sử | [06-tieu-thuyet-sau-1975.md](references/06-tieu-thuyet-sau-1975.md) |
-| Tản văn, tạp văn, tạp bút, du ký | [07-tan-van-du-ky.md](references/07-tan-van-du-ky.md) |
+| Tản văn, tạp văn, tạp bút, du ký; bài đăng, caption, chuyện của tôi, giới thiệu bản thân | [07-tan-van-du-ky.md](references/07-tan-van-du-ky.md) |
 | Kịch nói, chèo, tuồng, cải lương, vọng cổ | [08-kich-san-khau.md](references/08-kich-san-khau.md) |
 | Phê bình văn học, khảo cứu, văn hóa, phong tục, triết học | [09-phe-binh-khao-cuu.md](references/09-phe-binh-khao-cuu.md) |
 | Văn dịch: cổ điển phương Tây, Mỹ, Mỹ Latinh, Trung Hoa cổ điển, kiếm hiệp, Nhật | [10-van-hoc-dich.md](references/10-van-hoc-dich.md) |
+| Harry Potter bản Lý Lan; dịch hoặc viết truyện phép thuật, kỳ ảo thiếu nhi; đặt tên, thần chú, chơi chữ | [11-harry-potter-ly-lan.md](references/11-harry-potter-ly-lan.md) và [10-van-hoc-dich.md](references/10-van-hoc-dich.md) |
 
 Chỉ nêu kỹ năng ("tả nội tâm sâu", "kể cho sợ"): tra bảng đầu [ky-thuat.md](references/ky-thuat.md). Chỉ có tên tác giả hoặc tác phẩm: tìm tên đó bằng `grep -rn "tên" references/`. Không thấy thì chọn thể loại gần nhất và nói rõ mình đã chọn thế.
 
