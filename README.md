@@ -225,14 +225,6 @@ Vẫn lệnh ấy, đổi chữ cuối thành `codex`, `cursor` hoặc tên agen
 npx skills add mtuan1403/van-hoc-viet --skill '*' -g -a codex
 ```
 
-### Đã cài bản cũ
-
-Trước đây cả bộ là một skill tên `van-hoc-viet`. Tên ấy bỏ rồi. Gỡ nó đi, xong cài lại bằng lệnh ở trên:
-
-```bash
-npx skills remove van-hoc-viet -g
-```
-
 ### Cập nhật và gỡ
 
 Lệnh cập nhật chạy cho mọi skill bạn từng cài bằng `npx skills`, không riêng bộ này:

@@ -192,14 +192,6 @@ Use the same command and change the last word to `codex`, `cursor` or your agent
 npx skills add mtuan1403/van-hoc-viet --skill '*' -g -a codex
 ```
 
-### If you installed the old version
-
-The set used to be a single skill called `van-hoc-viet`. That name is gone. Remove it, then install again with the command above:
-
-```bash
-npx skills remove van-hoc-viet -g
-```
-
 ### Update and remove
 
 This updates every skill you have installed with `npx skills`, not only this set:
