@@ -8,7 +8,7 @@ Mã trong ngoặc vuông ở các hồ sơ trỏ về đây.
 - **◇** trong hồ sơ: hiểu biết chung của người soạn, chưa đối chiếu với bài nghiên cứu. Đừng trích ◇ như kết quả nghiên cứu.
 - Mục ghi “Bài về…” là mô tả nội dung, không phải nhan đề nguyên văn.
 
-Phần còn thiếu nguồn: truyện thơ dân tộc, tuồng, thơ mạng, Hoàng Phủ Ngọc Tường, Kim Lân, Ngô Tất Tố, Nguyễn Khải, văn dịch Kim Dung và Nhật Bản. Các dòng **Cách làm** và **Tiếng Việt** trong hồ sơ phần lớn là ◇: người soạn rút từ đặc điểm thể loại, chỉ chỗ có mã mới là điều nghiên cứu hoặc tác giả nói.
+Phần còn thiếu nguồn: hát nói, thơ mạng, truyện mạng và ngôn tình, hồi ký chính trị, phê bình ấn tượng, Hoàng Phủ Ngọc Tường, Kim Lân, Ngô Tất Tố, Nguyễn Khải, văn dịch Kim Dung và Nhật Bản. Các dòng **Cách làm** và **Tiếng Việt** trong hồ sơ phần lớn là ◇: người soạn rút từ đặc điểm thể loại, chỉ chỗ có mã mới là điều nghiên cứu hoặc tác giả nói.
 
 Mọi ví dụ trong khung trích ở các hồ sơ do người soạn viết, không phải trích tác phẩm, trừ chỗ ghi rõ.
 
@@ -139,7 +139,23 @@ Mọi ví dụ trong khung trích ở các hồ sơ do người soạn viết, k
 
 - **[98]** B. VnExpress. Trịnh Lữ, kẻ tài hoa (phỏng vấn). [Liên kết](https://vnexpress.net/trinh-lu-ke-tai-hoa-2141593.html)
 
-## 11. Harry Potter bản Lý Lan
+- **[114]** B. Tran Thi Kim Lien (2025). Developing an Interdisciplinary Framework to Assess Transfer of Character Voice in Translation of Fiction: Application to Translation of J.M. Coetzee's Disgrace into Vietnamese. Luận án, Australian National University. Phần lịch sử dịch thuật và mệnh đề quan hệ là luận án thuật lại nghiên cứu khác. [Liên kết](https://openresearch-repository.anu.edu.au/items/b154f9d6-133d-499d-98ea-a814ff3d8eeb)
+- **[115]** C. Phạm Thị Thủy. A Study on the Evaluation of Translation Quality of Literary Works (Prose). Luận án, ĐHQGHN; đọc bản thông tin luận án. [Liên kết](https://files.vnu.edu.vn/data/upload/2015/06/18080/2015_6_23_Pham%20thi%20Thuy_ULIS.doc)
+- **[116]** B. Trần Thị Trung Hiếu (2021). Nghiên cứu tương đương dịch thuật các phát ngôn cầu khiến Anh – Việt (qua so sánh nguyên bản tác phẩm Gone with the wind và 2 bản dịch tiếng Việt). Tóm tắt luận án. [Liên kết](https://ussh.vnu.edu.vn/uploads/ussh/dao-tao/2021_11/tom-tat-luan-an-24-trang-31.10.2021.pdf)
+- **[117]** B. Triệu Thu Hằng (2017). Bài về đánh giá bản dịch Đại gia Gatsby theo mô hình House. [Liên kết](https://js.vnu.edu.vn/FS/article/view/4174/3892)
+- **[118]** B. Trieu Thu Hang (2022). Challenges in literary translation: a case in English-Vietnamese translation of "The Great Gatsby". [Liên kết](https://js.vnu.edu.vn/FS/article/view/4839/4301)
+- **[119]** B. Đỗ Thúy Hằng (2026). Chiến lược dịch từ xưng hô tiếng Hàn sang tiếng Việt (trên cứ liệu bản dịch tác phẩm Người ăn chay của Han Kang). [Liên kết](https://jfs.ulis.vnu.edu.vn/index.php/fs/article/download/5768/4713/16584)
+- **[120]** B. Phạm Thái Bảo Ngọc, Nguyễn Hoàng Trung (2025). Dịch ẩn dụ trong văn học: phân tích hai bản dịch tiếng Việt tiểu thuyết The Strange Case of Dr. Jekyll and Mr. Hyde. [Liên kết](https://vjol.info.vn/ngonngu/article/download/135540/111211/)
+- **[121]** B. Lại Ngọc Anh (2024). Các phương thức chuyển dịch kết cấu bị động tiếng Hàn sang tiếng Việt (qua tác phẩm "Bố con cá gai"). [Liên kết](https://jfs.ulis.vnu.edu.vn/index.php/fs/article/download/5245/4502/12679)
+- **[122]** B. Bùi Thị Diên (2005). Các phương thức chuyển dịch câu bị động tiếng Anh sang tiếng Việt. Chỉ 46 câu trong một giáo trình tin học. [Liên kết](https://js.vnu.edu.vn/FS/article/view/2138/2037)
+- **[123]** B. Trần Thị Minh Phương (2017). Cách chuyển dịch các yếu tố danh hóa động từ trong tiếng Nhật sang tiếng Việt. [Liên kết](https://js.vnu.edu.vn/FS/article/view/4191/3910)
+- **[124]** B. Đỗ Lan Anh (2016). Vấn đề giao thoa trong dịch thuật Pháp-Việt. Lỗi của sinh viên khi dịch văn báo chí. [Liên kết](https://js.vnu.edu.vn/FS/article/view/2000/1902)
+- **[125]** C. Nguyen Khanh, Trương Bạch Lê (2018). Nghiên cứu việc dịch sang tiếng Việt những từ ngữ văn hóa trong tiểu thuyết Giết con chim nhại. [Liên kết](https://vjol.info.vn/nnvh/article/view/49443)
+- **[126]** C. Lương Bá Phương (2025). Chiến lược dịch các đơn vị ngôn ngữ không có tương đương trực tiếp trong dịch văn học Anh – Việt. [Liên kết](https://vjol.info.vn/dhcnhn/article/view/128671)
+- **[127]** B. Vũ Xuân Đoàn (2002). Vấn đề tu từ và dịch tu từ. [Liên kết](https://js.vnu.edu.vn/FS/article/view/3248/2845)
+- **[128]** B. Võ Thanh Dũ, Lê Thị Nhiên (2024). The Integration of Vietnamese Literature with French Literature in the Early 20th century: The Case of Writer Hồ Biểu Chánh. [Liên kết](https://esiculture.com/index.php/esiculture/article/download/1172/596/1881)
+
+### Lý Lan và Harry Potter
 
 - **[93]** B. Trieu Thu Hang (2018). Bài về cách dịch tên riêng trong Harry Potter tập 1. [Liên kết](https://js.vnu.edu.vn/FS/article/view/4245/3950)
 - **[94]** C. Trần Thị Kiều My, Hoàng Thị Linh Giang (2025). Bài về chiến lược dịch danh từ riêng trong Harry Potter và Hoàng Tử Lai. [Liên kết](https://vjol.info.vn/nnvh/article/view/122074)
@@ -164,6 +180,37 @@ Mọi ví dụ trong khung trích ở các hồ sơ do người soạn viết, k
 - **[111]** B. Bùi Thị Thu Trang (2024). Hiện tượng trộn mã ngôn ngữ trong giao tiếp của sinh viên chuyên Anh Trường Đại học Thương mại. [Liên kết](https://jshou.edu.vn/houjs/article/download/517/400)
 - **[112]** B. Nguyễn Phi Thu Trang, Lương Thị Minh Huyền, Phùng Gia Thế (2025). Ngôn ngữ và giọng điệu trong tiểu thuyết Mình và Họ của Nguyễn Bình Phương. [Liên kết](https://sjsh.hpu2.edu.vn/index.php/journal/article/download/623/254/2295)
 - **[113]** B. Trần Văn Phước (2015). Từ ngữ tiếng Anh vay mượn tạm thời trong quá trình trộn mã trên một số báo mạng bằng tiếng Việt. [Liên kết](https://jst-ud.vn/jst-ud/article/download/3329/3329/7132)
+
+- **[129]** B. Nguyễn Thị Liên Tâm (2010). Đặc điểm giọng điệu trong trường ca sử thi hiện đại. [Liên kết](https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/1660/1649)
+- **[130]** B. Nguyễn Thị Ái Thoa (2025). Những cách tân về nghệ thuật trong trường ca Thanh Thảo. [Liên kết](https://jos.husc.edu.vn/UPLOADS/numbers/88/1245_fulltext_04._van._nguyen_thi_ai_thoa.pdf)
+- **[131]** B. Nguyễn Thị Chính (2020). Tiêu chí nhận diện thơ văn xuôi. [Liên kết](https://dthujs.vn/index.php/dthujs/article/download/441/392/758)
+- **[132]** B. Lê Thị Quế (2020). Thơ thiếu nhi Việt Nam từ 1986 đến nay (tóm tắt luận án). [Liên kết](https://ussh.vnu.edu.vn/uploads/ussh/dao-tao/2020_12/le-thi-que.pdf)
+- **[133]** B. Trần Thị Minh (2020). Kiểu kết cấu vòng tròn và trùng điệp cú pháp từ đồng dao đến thơ thiếu nhi Việt Nam hiện đại. [Liên kết](https://vjol.info.vn/khxhvn/article/download/75221/63970)
+- **[134]** B. Vũ Thị Thu Hiền, Đỗ Thị Mai Trang (2024). Người kể chuyện trong tác phẩm “Tôi là Bêtô” của Nguyễn Nhật Ánh. [Liên kết](https://vjol.info.vn/dhhp/article/download/107085/90074)
+- **[135]** B. Ngô Bích Thu (2013). Dấu ấn của Edgar Allan Poe trong truyện khoa học giả tưởng của Viết Linh. [Liên kết](https://js.vnu.edu.vn/FS/article/view/1098/1066)
+- **[136]** B. Võ Quốc Việt (2025). “Biến thể của cô đơn” của Yang Phan qua góc nhìn phê bình hậu nhân. [Liên kết](https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/4557/3636)
+- **[137]** B. Trần Thị Len (2024). Vai trò của motif thiêng hoá trong truyền thuyết người Việt. [Liên kết](https://vjol.info.vn/tdm/article/download/105832/89060)
+- **[138]** B. Lưu Thị Hồng Việt (2014). Sự tương đồng và khác biệt về không gian trong truyện cổ tích thần kì người Việt và người Hàn. [Liên kết](https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2039/2023/2038)
+- **[139]** C. Lê Thị Hiền (2013). Khảo sát và nghiên cứu một số truyện thơ tiêu biểu của người Thái ở Việt Nam (trang thông tin luận án). [Liên kết](https://files.vnu.edu.vn/data/upload/2013/04/14407/2013_04_01_Le%20Thi%20Hien_TV.pdf)
+- **[140]** B. Nguyễn Ngọc Phú (2025). Bài về nghệ thuật tổ chức ngôn ngữ trong văn xuôi nhà nho Nam Bộ nửa sau thế kỷ XIX. [Liên kết](https://vjol.info.vn/tnu/article/download/131179/107693)
+- **[141]** B. Nguyễn Phạm Hùng (2002). Lại bàn về vấn đề thể loại trong văn học Việt Nam thời trung đại. [Liên kết](https://js.vnu.edu.vn/SSH/article/download/3191/2793)
+- **[142]** B. Võ Thị Bảy (2023). Đặc điểm truyện kinh dị Việt Nam nửa đầu thế kỷ XX (tóm tắt luận án). [Liên kết](https://hueuni.edu.vn/portal/vi/data/bandtdhlocal/20230612_145326_TOMTATLA_VOTHIBAY.pdf)
+- **[143]** B. Lê Hải Anh (2017). Phương thức kể chuyện đặc trưng của truyện kinh dị Việt Nam nửa đầu thế kỉ XX. [Liên kết](https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2156/2138/2153)
+- **[144]** B. Hoàng Thị Hiền Lê (2021). Đặc trưng thể loại trinh thám trong tiểu thuyết Bùi Huy Phồn giai đoạn 1930–1945. [Liên kết](https://www.vjol.info.vn/index.php/DHSPHN/article/download/65579/55264)
+- **[145]** B. Phan Tuấn Anh (2024). Những cách tân nghệ thuật của truyện trinh thám Việt Nam đầu thế kỷ XXI. [Liên kết](https://jos.husc.edu.vn/UPLOADS/numbers/76/1123_fulltext_09.phan_tuan_anh.pdf)
+- **[146]** B. Đoàn Thị Huệ (2017). Nghệ thuật hư cấu người kể chuyện đa thức trong tiểu thuyết lịch sử Việt Nam đương đại. [Liên kết](https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/329/321/330)
+- **[147]** B. Đoàn Thị Huệ (2020). Nghệ thuật hư cấu lời gián tiếp trong tiểu thuyết lịch sử Việt Nam đương đại. [Liên kết](https://vjol.info.vn/khxh/article/download/49033/40983)
+- **[148]** B. Đào Thị Nhu Mì (2025). Sự nối tiếp từ Nói Lối qua Hát Nam trong hát bội Bình Định. [Liên kết](https://vjol.info.vn/tcvanhoanghethuat/article/download/138718/113396)
+- **[149]** B. Đỗ Minh Hùng, Đào Thành Cổ (2019). Biện pháp tu từ so sánh, ẩn dụ và hoán dụ trong ca từ vọng cổ của Viễn Châu. [Liên kết](https://apps.agu.edu.vn/qlkh/storage/app/agu/1566294224-01-do-minh-hung-xxpdf.pdf)
+- **[150]** C. Nguyễn Thị Hà. Tản văn Việt Nam từ 1986 đến nay (trích yếu luận án). [Liên kết](https://media.hdu.edu.vn//Media/2015_qldtsdh.hdu.edu.vn/FolderFunc/202109/Documents/trich-yeu-la-ncs-nguyen-thi-ha-vie-20210927042058-e.pdf)
+- **[151]** B. Nguyễn Xuân Thành (2020). Nghệ thuật xây dựng kết cấu giễu nhại ở truyện ngắn Việt Nam giai đoạn 2000–2015. [Liên kết](https://jos.hueuni.edu.vn/index.php/hujos-ssh/article/download/5529/927/17803)
+- **[152]** B. Phạm Thị Lương (2017). Người kể chuyện ngôi thứ ba trong truyện ngắn hiện thực Việt Nam giai đoạn 1932–1945. [Liên kết](https://vjol.info.vn/index.php/khxh/article/download/45768/37070/)
+- **[153]** B. Nguyễn Thu Hường (2016). Về một kiểu kết cấu mới của tiểu thuyết Việt Nam 1940–1945: kết cấu tâm lí. [Liên kết](https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/460/452/461)
+- **[154]** B. Võ Thanh Hương (2015). Biểu hiện của ngôn ngữ giới trong “Ai tư vãn” của Lê Ngọc Hân. [Liên kết](https://stdj.scienceandtechnology.com.vn/index.php/stdj/article/download/1047/1423)
+- **[155]** B. Phạm Thị Thật (2009). Các nhà văn Pháp đương đại và thi pháp truyện ngắn. [Liên kết](https://js.vnu.edu.vn/FS/article/view/2230/2126)
+- **[156]** C. Nguyễn Thuý Diễm (2023). Cơ chế tạo hàm ý bằng phương thức vi phạm quy tắc cộng tác hội thoại trong truyện cười dân gian Việt Nam. [Liên kết](https://vjol.info.vn/tckhdhBacLieu/article/view/85743)
+- **[157]** C. Võ Xuân Hào, Nguyễn Văn Trang (2015). Ngôn ngữ xã hội trong phóng sự Vũ Trọng Phụng. [Liên kết](https://vjol.info.vn/NNDS/article/view/20901)
+- **[158]** C. Nguyễn Quang Hưng (2016). Tính đa giọng điệu của hồi kí văn học sau 1975. [Liên kết](https://jos.hueuni.edu.vn/index.php/hujos-ssh/article/view/3248)
 
 ## Luận án nên đọc thêm
 

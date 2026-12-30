@@ -10,7 +10,12 @@ Chung cho cả nhóm: lời **để nghe và để nhớ**. Không có tác gi�
 - **Câu**: trần thuật thẳng, nối bằng *bấy giờ, bèn, liền, từ đó, về sau*. Con số tròn thiêng (trăm trứng, chín ngà) ◇.
 - **Từ**: thần thoại dùng từ thô mà lớn (đội, đắp, khiêng, ném); truyền thuyết thêm từ triều đình (truyền, sứ giả, phán, lập đền thờ) và tên đất thật ◇.
 - **Dựng**: gốc tích lạ → thử thách lớn → chiến công → dấu vết còn đến nay. Câu cuối giải thích một ngọn núi, ao đầm, tục lệ ◇.
-- **Cách làm**: chọn dấu vết còn thấy hôm nay trước (gò, ao, tục), rồi kể ngược về việc sinh ra nó. Mỗi câu một việc làm bằng tay chân.
+- **Cách làm**:
+  1. Chọn dấu vết còn thấy hôm nay (gò, ao, đền, tục), rồi kể ngược về việc sinh ra nó.
+  2. Mở bằng một điềm lạ lúc sinh: mẹ nằm mộng, giẫm vết chân, thân có dấu.
+  3. Kể một hoặc hai chiến công, mỗi câu một việc làm bằng tay chân.
+  4. Cho nhân vật **hóa** chứ không chết, và để cái hóa đáp lại điềm lúc sinh: mộng thấy sao thì hóa thành sao. 126 trên 151 truyền thuyết khảo sát có cặp hô ứng này [137].
+  5. Khép bằng vĩ thanh: vua phong, dân lập đền, hội làng còn tới nay [137].
 - **Tiếng Việt**: gọi thần là *ông, bà, chàng, nàng*; động từ một tiếng; láy chỉ hình khối (*mênh mông, lổn nhổn*). Tránh "quyền năng", "vũ trụ", "định mệnh".
 - **Bẫy**: tả nội tâm; để thần nói năng dí dỏm; quên dấu vết ở cuối.
 
@@ -25,7 +30,12 @@ Chung cho cả nhóm: lời **để nghe và để nhớ**. Không có tác gi�
 - **Từ**: tên gọi trơn (Tấm, anh Khoai, phú ông, hai vợ chồng người tiều phu). Lời thoại hay có **câu vần làm chìa khóa**, lặp nguyên văn ba lần.
 - **Dựng**: nhân vật lý tưởng hóa theo thiện hoặc ác, sự việc móc xích, yếu tố thần kỳ tới đúng lúc bế tắc [12]. Vật trong truyện mang nghĩa văn hóa (cau, thị, chim) [14].
 - Truyện loài vật: ngắn, láu lỉnh, kết bằng lời giải thích (vì sao hổ có vằn) ◇.
-- **Cách làm**: viết câu vần chìa khóa trước, rồi dựng ba lần lặp quanh nó; lần ba đổi một chữ hoặc đổi người nghe.
+- **Cách làm**:
+  1. Viết câu vần chìa khóa trước.
+  2. Dựng ba lần lặp quanh nó; lần ba đổi một chữ hoặc đổi người nghe.
+  3. Vật thần kỳ là đồ trong nhà được thêm phép. Người đi lại giữa trần, trời, thủy phủ dễ dàng, không hỏi vì sao [138].
+  4. Cõi lạ thì lung linh, vàng ngọc, nhưng người ở đó vẫn làm lụng, thương, giận như người trần. Có thể lệch giờ: ba năm ở đó bằng ba trăm năm ở nhà [138].
+  5. Kết: thưởng và phạt đúng vật, đúng việc đã gieo ở đầu truyện ◇.
 - **Tiếng Việt**: *bèn, liền, thế là, chẳng bao lâu*; người và vật xưng *tôi – anh, ông – con, ta – ngươi*; láy đúng lúc khóc cười (*hu hu, mừng rỡ*). Tính từ thật ít: *hiền, xấu bụng, nghèo*.
 - **Bẫy**: nhân vật có quá khứ phức tạp; bài học nói thành lời; phép thuật cần giải thích.
 
@@ -50,13 +60,17 @@ Chung cho cả nhóm: lời **để nghe và để nhớ**. Không có tác gi�
 
 ## Truyện thơ dân tộc
 
-*Tiễn dặn người yêu (Thái), Út Lót – Hồ Liêu (Mường).* Mảng này chưa có bài nghiên cứu nào đọc được, toàn bộ là ◇.
+*Tiễn dặn người yêu (Thái), Út Lót – Hồ Liêu (Mường).* Dòng không có mã là ◇.
 
 - **Điểm nhìn**: lời người trong cuộc xen lời kể; gọi "anh yêu, em yêu".
 - **Câu**: dòng dài ngắn không đều, lặp cú pháp để **dặn**: "Đợi… hãy…", "Không… thì…". Thời gian đo bằng mùa, bằng việc nương.
 - **Từ**: nương, bản, khèn, khăn, rau ớt, sương, củi. Hình ảnh lấy ngay bên đường đi.
 - **Dựng**: yêu → cha mẹ gả cho người khác → tiễn → xa → gặp lại hoặc cùng chết.
-- **Cách làm**: mỗi lời dặn gắn một nơi cụ thể trên đường (suối, bếp, bờ rào) rồi lặp khuôn câu, thay nơi.
+- **Cách làm**:
+  1. Chọn gốc. Truyện thơ Thái có hai dạng: dựng từ **dân ca** (cốt khuyết, chủ yếu là lời người trong cuộc) hoặc từ **truyện cổ tích** (cốt đủ đầu đuôi, có kể) [139].
+  2. Theo gốc dân ca: xếp cảnh theo chặng đường tiễn, mỗi chặng một nơi thật (suối, bếp, bờ rào).
+  3. Mỗi lời dặn giữ khuôn câu, thay nơi và thay việc.
+  4. Cho nhân vật một thói quen riêng để thoát khỏi kiểu “chàng trai, cô gái” chung [139].
 - **Tiếng Việt**: từ một tiếng, chỉ vật, chỉ việc; hầu như không Hán-Việt. Nói thương bằng việc làm: *quay đầu, đợi, gửi khói*.
 - **Bẫy**: ép vào lục bát; dùng "nàng, chàng, tương tư".
 
@@ -74,7 +88,11 @@ Chung cho cả nhóm: lời **để nghe và để nhớ**. Không có tác gi�
 - **Truyện trạng**: trí khôn của kẻ dưới, chơi chữ và nói lái để hạ kẻ trên ◇.
 - **Ngụ ngôn**: vật hoặc người làm một việc hợp lý một nửa. Bài học tự hiện, hoặc gói thành một thành ngữ ◇.
 - **Câu**: cực ngắn, thoại là chính. Người kể tỉnh bơ.
-- **Cách làm**: viết câu cuối trước. Mọi câu trước đó chỉ để người đọc tin điều ngược lại. Chữ gây cười đứng cuối câu cuối.
+- **Cách làm**:
+  1. Viết câu cuối trước; chữ gây cười đứng cuối câu ấy.
+  2. Chọn một cách **nói trật** làm máy cười: nói sai mà tưởng đúng, nói thiếu hoặc thừa một ý, trả lời lạc câu hỏi, nói mập mờ hai nghĩa [156].
+  3. Giới thiệu thói xấu trong một câu, bằng một việc làm.
+  4. Lặp tình huống hai lần cho người đọc tin một hướng, lần ba lật.
 - **Tiếng Việt**: *anh chàng, lão, quan, thầy đồ*; thoại có *dạ, bẩm, ạ*, lễ phép càng dày thì đòn càng đau. Người kể không dùng "hài hước, thật buồn cười".
 - **Bẫy**: giải thích chỗ buồn cười; tả cảnh; nhân vật biết mình đang đùa.
 

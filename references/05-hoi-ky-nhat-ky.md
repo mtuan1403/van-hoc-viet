@@ -25,7 +25,11 @@ Viết về người thật còn sống, hoặc về đời của chính ngườ
 - **Nguyễn Hiến Lê** ◇: rành mạch, khiêm, có năm tháng, số trang, tiền nhuận bút; phán đoán ôn hòa.
 - **Vũ Bằng**: tự giễu, "kể tội mình", thành thật tới mức khó chịu [45].
 - **Chữ của Tô Hoài**: ghép nửa từ này với nửa từ kia (*nhẵn trơn, ẩm nhớp, đông nhộn*), ghép lạ (*vui thương*), gán cảm giác cho đồ vật, nói chuyện tế nhị bằng chữ vòng [109]. Tự chế theo cách đó, mỗi trang một hai chữ.
-- **Cách làm**: mỗi người một tật, một câu nói, một món ăn; kể việc trước, tên tuổi lớn sau. Việc xấu của mình kể thẳng hơn việc xấu của bạn.
+- **Cách làm**:
+  1. Mỗi người một tật, một câu nói, một món ăn; kể việc trước, tên tuổi lớn sau.
+  2. Trong một chương đổi giọng ít nhất hai lần: đẹp, đau, buồn cười, quái. Đa giọng là nét mới của hồi ký văn học sau 1975 [158].
+  3. Việc xấu của mình kể thẳng hơn việc xấu của bạn.
+  4. Chỗ không nhớ chắc thì nói là không chắc.
 - **Tiếng Việt**: *tôi, mình, ông ấy, thằng cha*; *đâu như, hình như, nghe đồn* khi không chắc; Nguyễn Hiến Lê thì câu đủ chủ vị, từ chuẩn.
 - **Bẫy**: danh sách tên người; "đó là những kỷ niệm không thể nào quên".
 

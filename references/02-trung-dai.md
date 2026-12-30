@@ -27,6 +27,26 @@ Chung cho cả nhóm: viết **theo khuôn**, có điển, có đối; người 
 > Ruộng bỏ hoang mà cỏ ngập bờ; chợ còn họp mà người vắng bóng.
 > Ngoài biên khói lửa chưa tàn, trai tráng đêm nằm không tháo giáp; trong xóm khăn tang đã trắng, mẹ già sớm dậy vẫn têm trầu.
 
+## Văn tế
+
+*Văn tế nghĩa sĩ Cần Giuộc (Nguyễn Đình Chiểu); Văn tế Trương Quỳnh Như (Phạm Thái).*
+
+- **Khuôn** ◇: lung khởi (*Hỡi ôi!*, nêu thời thế) → thích thực (*Nhớ linh xưa*, kể đời người mất) → ai vãn (*Ôi! Thương thay!*) → kết (*Có linh xin hưởng*).
+- **Câu**: cặp biền ngẫu, theo bảng năm kiểu ở mục trên.
+- **Hai lớp chữ** ở nhà nho Nam Bộ [140]: Hán-Việt cho *trung, nghĩa, tiết*; Nôm với từ láy, thành ngữ, vật thường ngày cho nỗi đau.
+- **Cách làm**:
+  1. Ghi năm việc người ấy làm mỗi ngày và một việc chưa kịp làm.
+  2. Phần thích thực chỉ kể việc làm và đồ dùng, chưa khen.
+  3. Câu nêu nghĩa lớn dùng Hán-Việt; câu ngay sau trở về manh áo, cái cuốc.
+  4. Sang ai vãn thì chuyển mắt nhìn sang người ở lại: mẹ, vợ, cây, bến.
+- **Bẫy**: khen bằng tính từ; viết cho người thật mà bịa chuyện đời họ.
+
+Cho một bạn chài mất trong bão:
+
+> Hỡi ôi! Sóng dữ đêm rằm; đèn chài tắt lửa.
+> Nhớ linh xưa: lưới rách vá ban ngày, vá cho kịp con nước; cơm nguội chia ba bát, chia cả phần con mèo.
+> Nào hay: thuyền ra tám bạn, sáng về đếm bảy bóng người; mâm dọn tám nơi, tối lại dư một đôi đũa.
+
 ## Truyền kỳ, bút ký trung đại
 
 *Truyền kỳ mạn lục (Nguyễn Dữ), Thượng kinh ký sự (Lê Hữu Trác), Vũ trung tùy bút (Phạm Đình Hổ).*
@@ -55,7 +75,11 @@ Chung cho cả nhóm: viết **theo khuôn**, có điển, có đối; người 
 - **Nội tâm**: tả cảnh ngụ tình, độc thoại, trường từ về nhan sắc, phẩm hạnh, thân phận [26]. Người kể hay xen lời than.
 - **Nhịp**: lục bát, điểm nhịp lẻ 3/3 có tiểu đối ở câu lục [3]. Luật ở [tho-luat.md](tho-luat.md).
 - **Từ nối kể**: *rằng, bỗng đâu, thoắt, lần lần, nghe lời, trông chừng*.
-- **Cách làm**: mỗi cặp lục bát làm một trong ba việc: kể, tả, than; đổi việc sau hai tới bốn cặp. Lời thoại vào bằng *rằng*, không cần tả ai nói.
+- **Cách làm**:
+  1. Dựng cốt ba chặng: gặp gỡ → tai biến → hội ngộ [141].
+  2. Mỗi cặp lục bát làm một trong ba việc: kể, tả, than; đổi việc sau hai tới bốn cặp.
+  3. Lời thoại vào bằng *rằng*, không cần tả ai nói.
+  4. Tới chỗ rẽ của số phận thì dừng kể, cho nhân vật nhìn cảnh sáu tới tám câu ◇.
 - **Tiếng Việt**: *chàng, nàng, thiếp*; đại từ mờ *ai, người*; láy đặt ở chỗ nhịp chẵn. Bậc bình dân thì bớt điển, thêm lời ăn tiếng nói.
 - **Bẫy**: chép cụm có sẵn của *Kiều*; mỗi câu một điển; kể chậm vì tả quá nhiều.
 
@@ -71,7 +95,11 @@ Chung cho cả nhóm: viết **theo khuôn**, có điển, có đối; người 
 - Một giọng độc thoại, song thất lục bát, đi theo **đợt sóng**: cô đơn → nhớ → mất → đành [28].
 - Trăng mờ, vật có đôi bị lẻ, trời hay đổi ý; đảo trang đưa tiếng than lên đầu; câu không chủ ngữ [28].
 - Lặp chữ bắc cầu câu trên xuống câu dưới ◇. Mẫu khổ thơ ở [tho-luat.md](tho-luat.md).
-- **Cách làm**: chọn ba vật quanh người chờ (đèn, gối, rèm), cho chúng trở lại ở mỗi đợt sóng với tình trạng tệ hơn.
+- **Cách làm**:
+  1. Đi vòng: hiện tại → quá khứ → hiện tại [141]. Việc đã xảy ra rồi, bài chỉ còn tâm trạng.
+  2. Chọn ba vật quanh người chờ (đèn, gối, rèm), cho chúng trở lại ở mỗi đợt sóng với tình trạng tệ hơn.
+  3. Đặt cặp đối trong một khổ: *xưa* với *giờ*, *mơ* với *thực*; đó là khung của *Ai tư vãn* [154].
+  4. Mỗi đợt sóng một cung: nhớ, trách, ngờ, tự dối mình, đành.
 - **Tiếng Việt**: Hán-Việt êm xen láy trầm (*đằng đẵng, dằng dặc, eo óc*); *thiếp – chàng*; câu hỏi không người đáp.
 - **Bẫy**: chèn sự kiện; than liền một cung.
 
@@ -97,6 +125,26 @@ Theo lối vịnh vật hai nghĩa:
 > Qua lửa nghìn phen mới hóa nồi
 > Méo miệng mặc ai chê với bán
 > Cơm lành canh ngọt đã ai ngồi?
+
+## Hát nói
+
+*Bài ca ngất ngưởng (Nguyễn Công Trứ), Hồng Hồng Tuyết Tuyết (Dương Khuê).* Toàn mục ◇ trừ chỗ có mã.
+
+- **Khuôn đủ khổ**: 11 câu, gồm khổ đầu 4, khổ giữa 4, khổ xếp 3. Muốn dài thì thêm khổ giữa (dôi khổ). Trước hoặc sau bài có thể có **mưỡu**, một hai cặp lục bát.
+- **Câu**: dài ngắn không đều [141], thường bảy tám tiếng; hai câu đầu khổ giữa hay là thơ chữ Hán hoặc Hán-Việt đối nhau; câu chót đúng **sáu tiếng**.
+- **Vần**: đi từng cặp, trắc và bằng thay nhau; câu 10 và câu 11 hiệp vần bằng.
+- **Giọng**: người từng trải nói chuyện với bạn và đào nương; ngông mà lịch lãm.
+- **Cách làm**:
+  1. Viết câu chót sáu tiếng trước: đó là thái độ sống của cả bài.
+  2. Khổ đầu nêu một lẽ đời rồi tự xưng mình vào đó.
+  3. Khổ giữa đặt cặp Hán-Việt trang nghiêm, câu kế tiếp hạ ngay xuống lời nói thường.
+- **Bẫy**: câu nào cũng bảy chữ như Đường luật; khoe chơi mà không thấy người từng làm việc lớn.
+
+Khổ xếp:
+
+> Trăng đã lặn mà câu chuyện còn dở,
+> Thôi thì thôi, một chén với người quen.
+> Nghe gà gáy, lại khêu đèn.
 
 ## Chương hồi
 

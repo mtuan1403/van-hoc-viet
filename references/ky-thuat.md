@@ -17,13 +17,13 @@ Dùng chung cho truyện, ký, kịch. Hồ sơ thể loại nói **giọng gì*
 | Đối thoại tư tưởng | Nguyễn Khải, Ma Văn Kháng | [06](06-tieu-thuyet-sau-1975.md) |
 | Cô đọng, lạnh | Nguyễn Huy Thiệp | [06](06-tieu-thuyet-sau-1975.md) |
 | Giọng nói Nam Bộ | Nguyễn Ngọc Tư, Sơn Nam, Đoàn Giỏi | [03](03-van-xuoi-1930-1975.md), [06](06-tieu-thuyet-sau-1975.md) |
-| Đặt tên, chơi chữ, truyện phép thuật | Lý Lan (dịch) | [11](11-harry-potter-ly-lan.md) |
+| Đặt tên, chế từ, chơi chữ | Lý Lan (dịch) | [10](10-van-hoc-dich.md) |
 | Sợ hãi, bí ẩn | Thế Lữ, Thảo Trang | [06](06-tieu-thuyet-sau-1975.md) |
 | Chuyển động, thiên nhiên cho trẻ | Võ Quảng, Tô Hoài, Đoàn Giỏi | [03](03-van-xuoi-1930-1975.md) |
 
 ## Điểm nhìn
 
-Bốn cách ở Nam Cao [86]: **bên trong** (thấy điều nhân vật thấy), **bên ngoài** (chỉ thấy việc làm), **phức hợp** (nhiều người nhìn một việc), **tuyến tính**. Chọn một cách làm nền cho mỗi cảnh; đổi thì đổi ở chỗ ngắt đoạn, hoặc trượt bằng lời nửa trực tiếp.
+Bốn cách ở Nam Cao [86]: **bên trong** (thấy điều nhân vật thấy), **bên ngoài** (chỉ thấy việc làm), **phức hợp** (nhiều người nhìn một việc), **tuyến tính**. Truyện ngắn hiện thực 1932–1945 dùng **bên ngoài** nhiều nhất [152]; kể ngoài rồi chỉ vào trong ở một khúc thì khúc ấy nặng hẳn lên. Chọn một cách làm nền cho mỗi cảnh; đổi thì đổi ở chỗ ngắt đoạn, hoặc trượt bằng lời nửa trực tiếp.
 
 ## Nội tâm
 

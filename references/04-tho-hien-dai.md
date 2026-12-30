@@ -75,7 +75,11 @@ Lục bát chân quê:
 - **Nguyễn Quang Thiều** ◇: câu dài, làng quê thành huyền thoại, hình ảnh siêu thực nghiêm trang.
 - **Vi Thùy Linh**: "Em – Anh" viết hoa, thân thể và khát khao nói thẳng, mệnh lệnh, điệp khúc [51].
 - **Phan Huyền Thư** ◇: chua, cắt chữ, giễu.
-- **Cách làm**: một hình ảnh lạ rồi kể nó như chuyện thường, không giải nghĩa. Xuống dòng tại chỗ nghĩa đổi hướng.
+- **Cách làm**:
+  1. Chọn một hình ảnh lạ, kể nó như chuyện thường, không giải nghĩa.
+  2. Bỏ hình ảnh trung tâm: đặt vài hình ảnh rời, mỗi cái nhiều nghĩa, để người đọc tự nối [52].
+  3. Cho âm gợi nghĩa: chữ này gọi chữ kia vì giống tiếng, như cách từ láy sinh ra [52].
+  4. Xuống dòng tại chỗ nghĩa đổi hướng. Lục bát thì có thể xuống dòng bậc thang.
 - **Tiếng Việt**: từ thường, chữ thường, ít láy, ít tính từ cảm xúc; tiếng Anh, tên thương hiệu chỉ khi là vật trong cảnh.
 - **Bẫy**: xuống dòng tùy tiện; trừu tượng chồng trừu tượng.
 
@@ -84,6 +88,60 @@ Lục bát chân quê:
 > chị không biết
 > chị chỉ thấy hôm nay nặng hơn hôm qua một chút
 > và con đường, lần đầu tiên, tránh sang một bên.
+
+## Trường ca
+
+*Những người đi tới biển (Thanh Thảo), Đường tới thành phố (Hữu Thỉnh).*
+
+- **Giọng**: nhiều giọng trong một bài. Ngôi ba lo phần sử, "tôi" làm chứng lo phần trữ tình [129]. Trước 1975 thiên về kể và đối thoại; sau 1975 thêm độc thoại, lời đời thường, triết lý [130].
+- **Người**: anh hùng là người thường. Lời ngợi ca đi cùng nỗi đau về phận người [130].
+- **Cách làm**:
+  1. Chọn một sự kiện, chia ba tới năm chương. Mỗi chương một người nói và một thể thơ.
+  2. Đổi cặp xưng hô khi đổi người nghe: con – mẹ, anh – em, tôi – các anh, chúng ta – đất nước [130].
+  3. Xen chương kể với chương độc thoại; cuối mỗi chương đặt một câu hỏi về được và mất.
+  4. Cho một vật trở lại ở mọi chương, mỗi lần mang nghĩa khác ◇.
+- **Tiếng Việt**: khẩu ngữ lính và tên việc nhà nông cạnh câu triết lý ngắn; từ bình dị cho người anh hùng.
+- **Bẫy**: một giọng hùng từ đầu tới cuối; ghép thơ lẻ rồi gọi là trường ca.
+
+> *(Chương hai. Lời người lái đò)*
+> Tôi chở đêm ấy bốn mươi người
+> sang tới bờ, đếm đủ bốn mươi
+> hôm chở về, tôi không đếm nữa
+> đò nhẹ quá, tay chèo tôi biết.
+
+## Thơ văn xuôi
+
+- **Hình thức**: chữ chạy liền, không xuống dòng theo câu thơ. Bù cho vần luật đã bỏ là một **tứ lạ** và những liên hệ bất ngờ [131].
+- **Nhạc ngầm**: lặp cú pháp, vế cân, bằng trắc luân phiên [131].
+- **Cách làm**:
+  1. Viết tứ ra một câu trước. Câu ấy không làm người đọc nghĩ lại thì đổi tứ.
+  2. Mượn một khuôn: thư, biên bản, đối thoại, chuyện rất ngắn.
+  3. Chọn một lối dấu câu cho cả bài: câu ngắn, đủ dấu thì gắt; bỏ hết dấu thì trôi như vô thức [131].
+  4. Lặp một khuôn câu ít nhất ba lần, lần cuối bẻ đi.
+- **Bẫy**: tản văn cắt ngắn; bỏ dấu câu mà không có dòng ý thức nào cần nó.
+
+> Biên bản kiểm kê căn nhà. Một cái bàn, còn ba chân. Một cái đồng hồ, còn chạy. Một người mẹ, còn đợi. Người lập biên bản đề nghị thanh lý những thứ không còn dùng. Người mẹ ký, rồi xin giữ lại cái đồng hồ.
+
+## Thơ thiếu nhi
+
+*Võ Quảng, Phạm Hổ, Trần Đăng Khoa.*
+
+- **Thể**: bốn chữ nhịp 2/2, vần nối nhau, dễ hát, là thể hay gặp (Võ Quảng 46/76 bài); ngoài ra năm chữ để kể, hai hoặc ba chữ cho mưa, tàu, trò chơi [132].
+- **Khung đồng dao**: câu mở trở lại ở cuối, hoặc một câu đứng đầu mọi khổ. Cứ hai dòng xong một ý, đọc vòng như trò chơi [133].
+- **Mắt trẻ**: mọi vật là bạn, có tiếng nói, nói chuyện được với bé [132].
+- **Cách làm**:
+  1. Chọn một vật bé chạm tới được và cho nó một việc, một tiếng kêu.
+  2. Viết từng cặp dòng: dòng trước tả hoặc đố, dòng sau gọi tên.
+  3. Mỗi cặp một động từ hay từ láy tượng thanh, tượng hình.
+  4. Khép bằng câu mở, giữ nguyên hoặc đổi vài chữ để vật ấy được nhìn khác đi [133].
+- **Bẫy**: lời dạy ở câu cuối; người lớn giả giọng ngọng.
+
+> Kêu lách ca lách cách
+> Là cái kéo cắt may
+> Đứng một chân cả ngày
+> Là cái ô sau cửa
+> Hễ mưa là chạy nữa
+> Vẫn cái ô một chân!
 
 ## Thơ mạng, thơ đại chúng
 

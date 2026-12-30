@@ -11,7 +11,11 @@ Mã nguồn ở [nguon.md](nguon.md), ◇ và các dòng **Cách làm**, **Tiế
 - **Dương Thụy**: tươi, đời sống xa xứ, quan sát văn hóa. **Nguyễn Phan Quế Mai**: ấm, ký ức gia đình, chiến tranh.
 - **Dựng**: vào bằng một vật → ký ức → một nhận ra không nói thành bài học → trở lại vật.
 - **Lõi của thể** [102]: bắt đầu từ một chuyện nhỏ, nói nhân danh **một người**, mở ra chuyện chung rồi để người đọc có quyền cãi. Người viết ngang hàng với người đọc, và thành thật với mình trước.
-- **Cách làm**: ghi vật → ba điều chỉ mình biết về vật ấy → một điều mình không chắc. Viết tới điều không chắc thì dừng.
+- **Cách làm**:
+  1. Ghi vật → ba điều chỉ mình biết về vật ấy → một điều mình không chắc.
+  2. Đi theo cảm xúc, không theo dàn ý; trong bài đổi giọng một lần (trầm sang đùa, hoặc ngược lại) [150].
+  3. Cho lẫn một thứ tiếng khác vào giọng mình: tiếng vùng, lời báo, chữ trên mạng, một câu cãi lý [150].
+  4. Viết tới điều không chắc thì dừng.
 - **Tiếng Việt**: *tôi*, thỉnh thoảng *mình*; *hóa ra, chắc là, đâu chừng*; tiếng vùng của người viết; động từ việc nhà. Bớt *bình yên, chênh vênh, hoài niệm*.
 - **Bẫy**: "cuộc sống là những chuyến đi"; câu hỏi tu từ liên tiếp; ai cũng có bà và nồi cá kho.
 

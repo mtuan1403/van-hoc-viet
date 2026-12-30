@@ -39,9 +39,13 @@ Mã nguồn ở [nguon.md](nguon.md), ◇ và các dòng **Cách làm**, **Tiế
 
 ## Tuồng
 
-*Sơn Hậu và các pho cung đình.* Toàn mục ◇. Trung, nịnh rạch ròi; lời Hán-Việt, biền ngẫu, "nói lối" gằn; nhân vật bái tổ, xưng danh, tả động tác ngay trong lời ("Lên ngựa! Trông vời ải bắc…"). Cao trào là chọn nghĩa bỏ tình. Bẫy: nhân vật do dự kiểu hiện đại.
+*Sơn Hậu và các pho cung đình.* Toàn mục ◇ trừ chỗ có mã. Trung, nịnh rạch ròi; lời Hán-Việt, biền ngẫu, "nói lối" gằn; nhân vật bái tổ, xưng danh, tả động tác ngay trong lời ("Lên ngựa! Trông vời ải bắc…"). Cao trào là chọn nghĩa bỏ tình. Bẫy: nhân vật do dự kiểu hiện đại.
 
-**Cách làm**: xưng danh → thế nguy → thử lòng → chọn nghĩa; mỗi quyết định kèm một động tác nói thành lời.
+**Cách làm**:
+1. Xưng danh → thế nguy → thử lòng → chọn nghĩa; mỗi quyết định kèm một động tác nói thành lời.
+2. Lời nói viết bằng **nói lối**: cặp câu đối nhau, mỗi vế ba tới mười chữ. Trong hát bội Bình Định, nói lối chiếm khoảng tám phần mười [148].
+3. Hết chỗ nói mới hát. Đặt một cặp nói lối **cùng tâm trạng** ngay trước câu Hát Nam để báo cho dàn nhạc [148].
+4. Hát Nam viết bằng lục bát hoặc song thất, và ghi tên điệu: *Nam Xuân* (vui), *Nam Ai* (đau, biệt ly), *Nam Xuân Nữ* (man mác, chia xa) [148].
 
 **Tiếng Việt**: *như ta đây, quân bay, thần, nịnh tặc, khá khen*; cặp câu đối nhau, tiếng cuối trắc cho gằn; Hán-Việt dày, thán từ (*ối, thương thay, hỡi*).
 
@@ -56,7 +60,11 @@ Mã nguồn ở [nguon.md](nguon.md), ◇ và các dòng **Cách làm**, **Tiế
 - **Lời ca** ◇: có những câu đáng lẽ nói thì ca; nói lối vài câu có vần làm đà; câu vọng cổ là văn xuôi dài có nhịp, thường xuống ở tiếng mang thanh huyền cuối câu đầu; xen lý, Nam ai, Nam xuân.
 - **Tuồng sử** (*Tiếng trống Mê Linh*) ◇: lời hào sảng, đối nhau, tình nhà nợ nước.
 - **Khác tuồng và chèo** [106]: lời gần tiếng nói thường ngày, ít điển tích dù còn đối; chia hồi, màn, lớp như kịch nói; tác giả giấu mình sau nhân vật; đề tài lấy từ tiểu thuyết và chuyện xã hội. Năm Châu đòi cái thật phải đẹp, cái đẹp phải thật.
-- **Cách làm**: cho hai người cùng có lý; người nhịn lâu hơn là người được ca.
+- **Cách làm**:
+  1. Cho hai người cùng có lý; người nhịn lâu hơn là người được ca.
+  2. Lời ca đi quanh một so sánh hoặc ẩn dụ lấy từ nghề và cảnh của nhân vật (gánh trầu, chiếc chiếu, giọt cà phê). Viễn Châu hay làm vậy, kể cả trong bài hài [149].
+  3. Hài thì ví thật đời và thật đúng tên; bi thì lấy dòng sông, phiên chợ, hoa, thuyền [149].
+  4. Nói lối vài câu có vần rồi mới vô vọng cổ.
 - **Bẫy**: vô vọng cổ khi chưa có gì để khóc; lời ca viết như thơ ngắn.
 
 > *(Nói lối)* Con nước lớn rồi con nước lại ròng,
