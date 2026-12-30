@@ -53,7 +53,7 @@ The skills learn technique from these analyses and do not copy the works; the gu
 
 Each prompt was sent word for word to the same model (Claude Opus 5.6) with the same settings, once without the skills installed and once with them. Each side ran exactly once, and the output is printed as it came, with no retries and no edits. The prompts were in Vietnamese and ended with "Output only the piece, no explanation."
 
-Three of the seven pairs are shown here, with the meaning in English under the first two. [All seven are in the Vietnamese README](README.md#không-skill-và-có-skill).
+Four of the eight pairs are shown here, with notes in English where they help. [All eight are in the Vietnamese README](README.md#không-skill-và-có-skill).
 
 #### Fiction
 
@@ -81,7 +81,16 @@ Three of the seven pairs are shown here, with the meaning in English under the f
 |---|---|
 | – Con về muộn đấy. – Bà nói, mắt vẫn không rời mấy mũi đan.<br><br>– Con biết ạ. Con xin lỗi bà. – Tôi nói.<br><br>– Súp của con nguội rồi.<br><br>Nói vậy nhưng bà vẫn đẩy bát súp về phía tôi. Súp chẳng nguội chút nào. Hẳn là bà đã hâm lại đến ba lần. | "Về muộn thế," bà nói, mắt không rời mấy mũi len đang đan.<br><br>"Cháu biết ạ. Cháu xin lỗi bà."<br><br>"Xúp nguội rồi đấy."<br><br>Nói vậy nhưng bà vẫn đẩy bát xúp về phía tôi. Xúp chẳng nguội chút nào. Chắc bà đã hâm đi hâm lại đến ba lần. |
 
-Seven prompts run once each are a sample, not proof that the skills always write better. Read both columns and judge for yourself.
+#### Translating made-up words
+
+**Prompt:** Translate this magical story into Vietnamese, turning the names and words the author made up into Vietnamese as well: "Never feed a Fibberfinch after dark," said Professor Mumblewick. "It repeats every lie you have ever told, and loudly." Tilly hid the cage under her Hushcloak, but it was too late. "I did my homework!" shrieked the bird. "The Sockswallower ate it!" Mumblewick raised his wand. "Dozzle!" he said, and the bird fell asleep, still muttering.
+
+| Without the skill | With the skill |
+|---|---|
+| "Đừng bao giờ cho chim Sẻ Xạo ăn sau khi trời tối," giáo sư Lẩm Cẩm nói. "Nó sẽ nhắc lại mọi lời nói dối mà trò từng nói, mà còn nhắc thật to nữa."<br><br>Tí Lị vội giấu chiếc lồng dưới tấm Áo Choàng Suỵt, nhưng đã quá muộn.<br><br>"Em làm bài tập rồi mà!" con chim ré lên. "Tại con Ngoạm Tất ăn mất đấy ạ!"<br><br>Giáo sư Lẩm Cẩm giơ đũa phép lên. "Khò khò khì!" ông hô, và con chim lăn ra ngủ, miệng vẫn còn lầm bầm. | – Chớ bao giờ cho Sẻ Ba Xạo ăn sau khi trời tối, – giáo sư Lầm Bầm nói. – Nó sẽ nhắc lại hết những lời nói dối của các con từ trước tới giờ, mà nhắc rõ to.<br><br>Ti Li giấu cái lồng dưới tấm Áo Choàng Nín Khe, nhưng muộn mất rồi.<br><br>– Con làm bài tập rồi mà! – con chim ré lên. – Tại con Nuốt Vớ ăn mất đó!<br><br>Giáo sư Lầm Bầm giơ đũa phép lên.<br><br>– Gật gà gù! – thầy hô, và con chim lăn ra ngủ, miệng vẫn còn lẩm bẩm. |
+| *Fibberfinch: Sẻ Xạo, "Fibbing Sparrow". Mumblewick: Lẩm Cẩm, "Doddery". Hushcloak: Áo Choàng Suỵt, "Shh Cloak". Sockswallower: Ngoạm Tất, "Sock Chomper". Dozzle: Khò khò khì, a snoring sound.* | *Fibberfinch: Sẻ Ba Xạo, "Tall-Tale Sparrow". Mumblewick: Lầm Bầm, "Mumble". Hushcloak: Áo Choàng Nín Khe, "Dead-Silent Cloak". Sockswallower: Nuốt Vớ, "Sock Swallower". Dozzle: Gật gà gù, from the word for nodding off.* |
+
+Eight prompts run once each are a sample, not proof that the skills always write better. Read both columns and judge for yourself.
 
 ### One scene, three regions
 

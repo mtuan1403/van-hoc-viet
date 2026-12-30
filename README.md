@@ -99,6 +99,14 @@ Mỗi đề dưới đây được gửi y nguyên cho cùng một model (Claude
 |---|---|
 | – Con về muộn đấy. – Bà nói, mắt vẫn không rời mấy mũi đan.<br><br>– Con biết ạ. Con xin lỗi bà. – Tôi nói.<br><br>– Súp của con nguội rồi.<br><br>Nói vậy nhưng bà vẫn đẩy bát súp về phía tôi. Súp chẳng nguội chút nào. Hẳn là bà đã hâm lại đến ba lần. | "Về muộn thế," bà nói, mắt không rời mấy mũi len đang đan.<br><br>"Cháu biết ạ. Cháu xin lỗi bà."<br><br>"Xúp nguội rồi đấy."<br><br>Nói vậy nhưng bà vẫn đẩy bát xúp về phía tôi. Xúp chẳng nguội chút nào. Chắc bà đã hâm đi hâm lại đến ba lần. |
 
+#### Dịch chữ tác giả tự đặt
+
+**Đề:** Dịch đoạn truyện phép thuật này sang tiếng Việt, các tên và từ do tác giả tự đặt cũng phải chuyển sang tiếng Việt: "Never feed a Fibberfinch after dark," said Professor Mumblewick. "It repeats every lie you have ever told, and loudly." Tilly hid the cage under her Hushcloak, but it was too late. "I did my homework!" shrieked the bird. "The Sockswallower ate it!" Mumblewick raised his wand. "Dozzle!" he said, and the bird fell asleep, still muttering.
+
+| Không skill | Có skill |
+|---|---|
+| "Đừng bao giờ cho chim Sẻ Xạo ăn sau khi trời tối," giáo sư Lẩm Cẩm nói. "Nó sẽ nhắc lại mọi lời nói dối mà trò từng nói, mà còn nhắc thật to nữa."<br><br>Tí Lị vội giấu chiếc lồng dưới tấm Áo Choàng Suỵt, nhưng đã quá muộn.<br><br>"Em làm bài tập rồi mà!" con chim ré lên. "Tại con Ngoạm Tất ăn mất đấy ạ!"<br><br>Giáo sư Lẩm Cẩm giơ đũa phép lên. "Khò khò khì!" ông hô, và con chim lăn ra ngủ, miệng vẫn còn lầm bầm. | – Chớ bao giờ cho Sẻ Ba Xạo ăn sau khi trời tối, – giáo sư Lầm Bầm nói. – Nó sẽ nhắc lại hết những lời nói dối của các con từ trước tới giờ, mà nhắc rõ to.<br><br>Ti Li giấu cái lồng dưới tấm Áo Choàng Nín Khe, nhưng muộn mất rồi.<br><br>– Con làm bài tập rồi mà! – con chim ré lên. – Tại con Nuốt Vớ ăn mất đó!<br><br>Giáo sư Lầm Bầm giơ đũa phép lên.<br><br>– Gật gà gù! – thầy hô, và con chim lăn ra ngủ, miệng vẫn còn lẩm bẩm. |
+
 #### Phê bình
 
 **Đề:** Viết một đoạn chân dung văn học khoảng 100 chữ về một nhà thơ hư cấu tên Lê Vọng, chuyên viết về mưa.
@@ -107,7 +115,7 @@ Mỗi đề dưới đây được gửi y nguyên cho cùng một model (Claude
 |---|---|
 | Lê Vọng làm thơ về mưa suốt bốn mươi năm mà hiếm khi gọi thẳng tên nó. Trong thơ ông, mưa là tiếng mẹ dời chiếc thau hứng dột lúc nửa đêm, là vệt nước còn trên yên xe của người khách vừa về. Ông sống một mình ở căn gác cuối phố Huế, mái tôn không chịu thay, bảo rằng ngói làm mưa nói nhỏ đi. Câu thơ ông ngắn, hay bỏ lửng, như người đang kể thì dừng lại nghe ngoài hiên. Có kẻ chê ông cả đời chỉ một đề tài. Ông cười, rót thêm trà: "Tôi đã viết xong trận nào đâu." | Lê Vọng viết về mưa hơn ba mươi năm mà rất ghét bị ướt. Trời vừa sầm, ông đã rút chân khỏi thềm, khép cửa, rồi ngồi nghe. Bởi thế mưa trong thơ ông ít khi có hình: nó là tiếng gõ trên mái tôn nhà bên, tiếng cái chậu hứng dột đổi giọng khi gần đầy. Có người chê ông chật, cả đời quanh quẩn một thứ nước. Ông cười, bảo mình đã viết được trận nào cho xong đâu. Đọc kỹ mới thấy, trong mỗi cơn mưa của ông đều có một người chưa về, và người ngồi trong nhà không bao giờ nhận là mình đang đợi. |
 
-Bảy đề, mỗi đề một lần chạy, chỉ đủ để xem thử chứ chưa chứng minh được skill luôn viết hay hơn. Bạn đọc hai cột rồi tự chấm, hoặc chép đề về chạy lại.
+Tám đề, mỗi đề một lần chạy, chỉ đủ để xem thử chứ chưa chứng minh được skill luôn viết hay hơn. Bạn đọc hai cột rồi tự chấm, hoặc chép đề về chạy lại.
 
 ### Một cảnh, ba giọng
 
