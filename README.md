@@ -47,9 +47,85 @@ Skill học kỹ thuật qua các bài phân tích, không chép tác phẩm; h�
 
 ## Ví dụ
 
-Mấy đoạn dưới đây đều viết mới để làm mẫu, không chép của nhà văn nào.
+### Không skill và có skill
+
+Mỗi đề dưới đây được gửi y nguyên cho cùng một model (Claude Opus 5.6), cùng cài đặt, một lần không cài skill và một lần có cài. Mỗi bên chạy đúng một lần, kết quả in nguyên văn, không chọn lại và không sửa. Cuối mỗi đề có thêm câu "Chỉ đưa bài, không giải thích."
+
+#### Truyện
+
+**Đề:** Viết một đoạn truyện ngắn khoảng 100 chữ, giọng miền Tây: má gọi điện hỏi con Tết có về không.
+
+| Không skill | Có skill |
+|---|---|
+| Điện thoại reo lúc Tư còn lui cui trong xưởng.<br><br>"Tết này bây có dìa hông con?"<br><br>"Dạ… chắc hông má ơi. Vé mắc quá, với lại chủ kêu tăng ca."<br><br>Đầu dây bên kia im re, chỉ nghe tiếng gà cục tác sau hè.<br><br>"Ờ, hông dìa thì thôi, mần ráng giữ sức nghen. Má hỏi chừng vậy thôi hà."<br><br>Rồi má nói lảng qua chuyện nồi thịt kho, chuyện cây mai ba lặt lá hồi rằm, năm nay nụ nhiều dữ lắm.<br><br>"Má gói bánh tét chưa?"<br><br>"Rồi. Có đòn chuối, để dành cho bây đó."<br><br>Tư quẹt mắt, ngó tờ lịch.<br><br>"Má, để con dìa. Trễ gì cũng dìa."<br><br>"Thiệt hông đó? Ông ơi, thằng Tư nó dìa!" | Hăm ba, má gọi. Má hỏi bển mưa hông, rồi khoe con vịt xiêm bữa nay lội hết nổi, mập quá trời mập.<br><br>Tôi nói dạ, chắc Tết này xưởng tăng ca, người ta trả gấp ba lận má.<br><br>Đầu dây bên kia nghe tiếng ghe chạy ngang, xa dần, tắt hẳn. Má nói ờ, gấp ba thì ham chớ. Vậy thôi, để má kêu thằng Út khỏi giăng mùng nhà trên.<br><br>– Giăng chi sớm vậy má?<br><br>– Ờ, thì giăng thử coi có lủng chỗ nào hông.<br><br>Rồi má biểu cúp đi, tốn tiền. Mà má quên bấm tắt. Tôi nghe tiếng dép lẹp xẹp ra sau hè, tiếng má rầy con vịt:<br><br>– Ăn đi, còn lâu mới tới bây. |
+
+**Khác ở đâu:** Bản không skill cho má hỏi thẳng, con đổi ý, kết vui. Bản có skill không để má hỏi câu nào về chuyện về: má nói sang con vịt, cái mùng, và người đọc tự hiểu.
+
+#### Thơ
+
+**Đề:** Làm bốn câu lục bát về người yêu cũ đi lấy chồng.
+
+| Không skill | Có skill |
+|---|---|
+| Em đi pháo đỏ rợp đường,<br>Anh về gom lại mùi hương cuối mùa.<br>Câu thề ngày ấy như đùa,<br>Đò sang bến khác, gió lùa bến xưa. | Hôm em xe cưới qua cầu<br>Anh ra tưới nốt giàn trầu trước sân<br>Mẹ anh đếm lá tần ngần<br>Rồi đem biếu hết xóm gần, xóm xa. |
+
+**Khác ở đâu:** Hai bài đều đúng vần. Bản không skill dùng hình ảnh quen của thơ thất tình: pháo đỏ, con đò, bến xưa. Bản có skill kể một việc: giàn trầu không còn dùng tới, mẹ hái lá đem cho.
+
+#### Ký
+
+**Đề:** Viết một đoạn tản văn khoảng 100 chữ về quán trà đá vỉa hè Hà Nội.
+
+| Không skill | Có skill |
+|---|---|
+| Dưới gốc sấu già đầu phố, quán trà đá của bà cụ chỉ có chiếc bàn gỗ thấp, dăm cái ghế nhựa xanh đỏ và lọ kẹo lạc đã mờ nắp. Vậy mà trưa nào cũng đông. Anh xe ôm gác mũ lên đầu gối, cậu sinh viên cúi xuống trang sách, ông hưu trí kể mãi một trận bóng cũ. Cốc trà vàng sánh, đá va lanh canh, ngụm đầu chan chát, ngụm sau ngọt dần nơi cổ họng. Xe cộ ngoài kia cứ cuồn cuộn trôi, còn ở đây thời gian như ngồi xổm xuống, thong thả phe phẩy chiếc quạt nan. Đứng dậy, trả mấy nghìn lẻ, thấy lòng mình nhẹ đi một chút. | Quán có bốn cái ghế nhựa, một cái đã nứt, ai đến sau thì ngồi cái ấy. Bà chủ rót trà không nhìn cốc, mắt còn canh đầu phố xem có xe phường. Trà nhạt, đá to, uống cốt để có cái cầm tay. Bên phải tôi, hai ông đang chia lại thế giới. Bên trái, một cậu áo xanh giao hàng nhai kẹo lạc, chốc chốc lại liếc điện thoại. Chẳng ai quen ai, thế mà lúc xe phường tới thật, cả quán cùng đứng dậy, mỗi người ôm một cái ghế, nép vào ngõ. Xe đi khuất, lại bày ra. Tôi ngồi xuống, lần này trúng cái ghế nứt. Cốc trà vẫn trên tay, đá chưa kịp tan. |
+
+**Khác ở đâu:** Bản không skill tả quán rồi kết bằng cảm nghĩ "thấy lòng mình nhẹ đi một chút". Bản có skill kể một chuyện xảy ra ở quán và dừng ở cốc trà.
+
+#### Sân khấu
+
+**Đề:** Viết một đoạn kịch nói khoảng 100 chữ: hai anh em bàn chuyện bán nhà sau đám tang mẹ.
+
+| Không skill | Có skill |
+|---|---|
+| *(Gian nhà cũ. Khói nhang chưa tan. HẢI xếp chồng ghế nhựa. LAN rửa chén, quay lưng lại.)*<br><br>**HẢI:** Có người trả ba tỷ hai.<br><br>**LAN:** Mẹ mới nằm xuống hôm qua.<br><br>**HẢI:** Người ta gọi, anh nghe máy thôi.<br><br>**LAN:** Anh nghe lâu lắm. Em rửa xong hai mâm chén.<br><br>**HẢI:** *(im một lúc)* Tiền viện anh vay, tháng sau tới hạn.<br><br>**LAN:** *(tắt nước)* Sao không nói với em?<br><br>**HẢI:** Mẹ dặn đừng nói. Mẹ sợ em bán xe.<br><br>*(LAN lau tay, tới bên cột nhà, sờ những vạch khắc chiều cao.)*<br><br>**LAN:** Vạch này của anh, năm lớp Năm.<br><br>**HẢI:** Của em đó. Hồi đó em cao hơn anh.<br><br>**LAN:** *(bật cười, rồi thôi)* Bán thì bán. Nhưng cưa cây cột này cho em.<br><br>**HẢI:** Cưa cột thì sập nhà.<br><br>**LAN:** Ừ. Thì đợi qua bốn chín ngày.<br><br>*(HẢI gỡ một chiếc ghế xuống, ngồi. Đèn tắt.)* | *(Gian nhà giữa. Khuya. Bàn thờ còn nghi ngút khói. Trên chiếu, một chùm chìa khóa.)*<br><br>ANH: Người ta hẹn mai đặt cọc.<br><br>EM: Bát cơm cúng mẹ còn nóng đấy.<br><br>ANH: Họ không đợi được.<br><br>EM: Mẹ thì đợi được. Đợi anh sáu cái Tết cơ mà.<br><br>ANH: *(đẩy chùm chìa khóa sang)* Chú giữ, mai mở cửa cho họ xem.<br><br>EM: Chìa nào cửa nào, anh còn nhớ không?<br><br>ANH: *(lần từng chiếc)* Cổng. Bếp. Buồng mẹ… Chiếc này?<br><br>EM: Cổng sau. Mẹ đánh thêm, phòng anh về khuya.<br><br>*(Im lặng. ANH nắm chặt chiếc chìa.)*<br><br>ANH: Tao nợ, Thành ạ. Nợ nhiều lắm.<br><br>EM: Mẹ biết. Mẹ dặn em cứ bán. |
+
+**Khác ở đâu:** Cả hai đều dựng lớp kịch quanh một vật: cây cột và chùm chìa khóa. Bản có skill ngắn hơn, sát mức 100 chữ của đề hơn.
+
+#### Dân gian và trung đại
+
+**Đề:** Viết một truyện cổ tích khoảng 120 chữ giải thích vì sao đom đóm có đèn.
+
+| Không skill | Có skill |
+|---|---|
+| Ngày xưa, đom đóm chỉ là con bọ nhỏ xám xịt, sống bên bờ ao. Một đêm không trăng, đom đóm nghe tiếng khóc trong bụi tre: chim sẻ non lạc mẹ, run lẩy bẩy giữa trời tối đen.<br><br>Đom đóm bay lên xin Ông Trời chút ánh sáng. Ông Trời bảo:<br><br>– Ta chỉ còn một mẩu sao vụn, nóng lắm. Ngươi mang nổi không?<br><br>Đom đóm gật đầu, ôm mẩu sao vào bụng. Bụng bỏng rát, nó vẫn bay trước, chập chờn dẫn sẻ non qua ao, qua ruộng, về tận tổ.<br><br>Sáng ra, đom đóm đem trả mẩu sao. Ông Trời cười:<br><br>– Ngươi giữ lấy. Đèn nên ở với kẻ biết soi đường cho người khác.<br><br>Từ đó, đêm hè nào đom đóm cũng thắp đèn đi khắp bờ ao, bụi tre, xem còn ai lạc lối. | Ngày xửa ngày xưa, đom đóm chỉ là con bọ nhỏ, đen thui, ở nhờ bụi tre cạnh nhà một bà cụ nghèo. Đêm nào bà cũng chong đèn vá áo thuê, đom đóm bay vào đậu nhờ cho ấm.<br><br>Một tối, thằng cháu đi chăn trâu mãi chưa về. Bà cầm đèn đi tìm, ra tới bờ ao thì gió thổi tắt mất. Bà ngồi khóc hu hu. Đom đóm liền chui vào bấc đèn, ôm lấy đốm tàn cuối cùng, bay đi trước, vừa bay vừa gọi:<br><br>– Đèn tắt có tôi, theo tôi thì thấy!<br><br>Bà lần theo, gặp cháu đang đứng khóc bên bờ lau.<br><br>Về đến nhà, bà bảo:<br><br>– Lửa ấy ta cho con.<br><br>Từ đó, đom đóm đeo đèn sau bụng. Đêm hè, nó vẫn bay dọc bờ ao, xem có ai lạc đường. |
+
+**Khác ở đâu:** Hai bản gần ngang nhau. Bản không skill để Ông Trời nói ra bài học; bản có skill cho đom đóm lấy lửa từ cây đèn của bà cụ.
+
+#### Dịch
+
+**Đề:** Dịch đoạn truyện này sang tiếng Việt: "You're late," said Grandma, not looking up from her knitting. "I know. I'm sorry," I said. "Your soup is cold." She pushed the bowl towards me anyway. It was not cold at all. She must have warmed it three times.
+
+| Không skill | Có skill |
+|---|---|
+| – Con về muộn đấy. – Bà nói, mắt vẫn không rời mấy mũi đan.<br><br>– Con biết ạ. Con xin lỗi bà. – Tôi nói.<br><br>– Súp của con nguội rồi.<br><br>Nói vậy nhưng bà vẫn đẩy bát súp về phía tôi. Súp chẳng nguội chút nào. Hẳn là bà đã hâm lại đến ba lần. | "Về muộn thế," bà nói, mắt không rời mấy mũi len đang đan.<br><br>"Cháu biết ạ. Cháu xin lỗi bà."<br><br>"Xúp nguội rồi đấy."<br><br>Nói vậy nhưng bà vẫn đẩy bát xúp về phía tôi. Xúp chẳng nguội chút nào. Chắc bà đã hâm đi hâm lại đến ba lần. |
+
+**Khác ở đâu:** Bản không skill dịch đủ cả "Bà nói", "Tôi nói". Bản có skill bỏ "Tôi nói" vì lời thoại đã rõ ai nói, và dùng cặp bà – cháu.
+
+#### Phê bình
+
+**Đề:** Viết một đoạn chân dung văn học khoảng 100 chữ về một nhà thơ hư cấu tên Lê Vọng, chuyên viết về mưa.
+
+| Không skill | Có skill |
+|---|---|
+| Lê Vọng làm thơ về mưa suốt bốn mươi năm mà hiếm khi gọi thẳng tên nó. Trong thơ ông, mưa là tiếng mẹ dời chiếc thau hứng dột lúc nửa đêm, là vệt nước còn trên yên xe của người khách vừa về. Ông sống một mình ở căn gác cuối phố Huế, mái tôn không chịu thay, bảo rằng ngói làm mưa nói nhỏ đi. Câu thơ ông ngắn, hay bỏ lửng, như người đang kể thì dừng lại nghe ngoài hiên. Có kẻ chê ông cả đời chỉ một đề tài. Ông cười, rót thêm trà: "Tôi đã viết xong trận nào đâu." | Lê Vọng viết về mưa hơn ba mươi năm mà rất ghét bị ướt. Trời vừa sầm, ông đã rút chân khỏi thềm, khép cửa, rồi ngồi nghe. Bởi thế mưa trong thơ ông ít khi có hình: nó là tiếng gõ trên mái tôn nhà bên, tiếng cái chậu hứng dột đổi giọng khi gần đầy. Có người chê ông chật, cả đời quanh quẩn một thứ nước. Ông cười, bảo mình đã viết được trận nào cho xong đâu. Đọc kỹ mới thấy, trong mỗi cơn mưa của ông đều có một người chưa về, và người ngồi trong nhà không bao giờ nhận là mình đang đợi. |
+
+**Khác ở đâu:** Hai bản khá gần nhau. Bản có skill thêm một nhận định về chính thơ Lê Vọng: mưa nào cũng có một người chưa về.
+
+Bảy đề, mỗi đề một lần chạy, chỉ đủ để xem thử chứ chưa chứng minh được skill luôn viết hay hơn. Phần "Khác ở đâu" là nhận xét của người làm bộ này; bạn nên đọc hai cột rồi tự chấm, hoặc chép đề về chạy lại.
 
 ### Một cảnh, ba giọng
+
+Từ đây trở xuống là các đoạn viết mới để làm mẫu, không chép của nhà văn nào.
 
 Cùng một chuyện: mẹ gọi điện hỏi con Tết có về không.
 
