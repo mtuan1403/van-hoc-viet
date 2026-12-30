@@ -1,6 +1,6 @@
 # van-hoc-viet
 
-Skill cho AI agent viết tiếng Việt theo **văn phong của từng thể loại văn học Việt Nam**. Bạn nêu thể loại, tác giả hoặc tác phẩm; agent mở đúng hồ sơ văn phong rồi viết bài mới theo lối ấy.
+Skill cho AI agent viết tiếng Việt theo **văn phong của từng thể loại văn học Việt Nam**. Bạn nêu thể loại, giọng muốn có, hoặc một tác giả, tác phẩm; agent mở đúng hồ sơ văn phong rồi viết bài mới theo lối ấy.
 
 *An agent skill for writing in Vietnamese literary styles, from folk tales and lục bát verse to modern fiction, stage plays and literary translation. Name a genre, author or work and the agent writes a new piece in that style. The skill itself is in Vietnamese.*
 
@@ -24,11 +24,23 @@ Mở phiên mới sau khi cài. Agent khác đọc được định dạng `SKIL
 
 ## Dùng thử
 
+Gọi bằng thể loại, thời kỳ, cảm giác, hoặc chỉ đề tài; không cần nhớ tên tác giả.
+
+```text
+/van-hoc-viet viết một truyện cổ tích về cây tre
+/van-hoc-viet làm bốn câu ca dao về cây cau
+/van-hoc-viet kể một chuyện làng quê đêm ba mươi Tết, càng đọc càng sợ
+/van-hoc-viet viết về mẹ đợi con ngày mưa, giọng miền Tây, buồn mà tỉnh
+/van-hoc-viet sửa đoạn này cho bớt giọng văn dịch: ...
+```
+
+Muốn đúng một giọng thì nêu tên tác giả hoặc tác phẩm:
+
 ```text
 /van-hoc-viet viết một truyện ngắn lối Thạch Lam về buổi chiều mưa
-/van-hoc-viet làm bốn câu lục bát kiểu ca dao về cây cau
-/van-hoc-viet viết lại đoạn này theo giọng trào phúng Vũ Trọng Phụng: ...
 ```
+
+Chỉ đưa đề tài thì agent tự chọn thể loại và giọng, rồi ghi một dòng cuối bài cho biết đã chọn gì.
 
 Ví dụ đầu ra, cảnh mẹ đợi con theo lối truyện thơ Nôm:
 
