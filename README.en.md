@@ -49,11 +49,7 @@ The skills learn technique from these analyses and do not copy the works; the gu
 
 ## Examples
 
-### Without and with the skill
-
-Each prompt was sent word for word to the same model (Claude Opus 5.6) with the same settings, once without the skills installed and once with them. Each side ran exactly once, and the output is printed as it came, with no retries and no edits. The prompts were in Vietnamese and ended with "Output only the piece, no explanation."
-
-Four of the eight pairs are shown here, with notes in English where they help. [All eight are in the Vietnamese README](README.md#không-skill-và-có-skill).
+Four of the eight pairs are shown here, with notes in English where they help. [All eight are in the Vietnamese README](README.md#ví-dụ).
 
 #### Fiction
 

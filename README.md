@@ -47,10 +47,6 @@ Skill học kỹ thuật qua các bài phân tích, không chép tác phẩm; h�
 
 ## Ví dụ
 
-### Không skill và có skill
-
-Mỗi đề dưới đây được gửi y nguyên cho cùng một model (Claude Opus 5.6), cùng cài đặt, một lần không cài skill và một lần có cài. Mỗi bên chạy đúng một lần, kết quả in nguyên văn, không chọn lại và không sửa. Cuối mỗi đề có thêm câu "Chỉ đưa bài, không giải thích."
-
 #### Truyện
 
 **Đề:** Viết một đoạn truyện ngắn khoảng 100 chữ, giọng miền Tây: má gọi điện hỏi con Tết có về không.
