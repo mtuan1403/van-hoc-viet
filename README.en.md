@@ -275,9 +275,7 @@ Put only the verse lines in the file, without a title. The script guesses redupl
 
 [nguon.md](chung/nguon.md) says how far each source was read: 27 for their content, 117 in abstract, conclusion and relevant passages, and 11 only as an abstract or information page.
 
-Anything marked ◇ in the guides is general knowledge that has not been checked against research. Please don't cite it as a finding. Some areas are still thinly sourced, such as *hát nói*, internet poetry and web fiction; the top of the source file lists them.
-
-There is no comparison yet of writing with and without the skills.
+Anything marked ◇ in the guides is general knowledge that has not been checked against research. Please don't cite it as a finding.
 
 A story written "in the manner of Thạch Lam" is just that. If you publish it, please say so, and don't let readers think he wrote it.
 

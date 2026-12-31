@@ -335,9 +335,7 @@ Tệp thơ chỉ để câu thơ, bỏ nhan đề ra. Script đoán từ láy th
 
 [nguon.md](chung/nguon.md) ghi mức đã đọc của từng nguồn: 27 bài đọc nội dung, 117 bài đọc tóm tắt, kết luận và đoạn liên quan, 11 bài chỉ đọc tóm tắt hoặc trang thông tin.
 
-Chỗ nào trong hồ sơ có dấu ◇ là hiểu biết chung, chưa dò lại với nghiên cứu nào, xin đừng trích như kết quả nghiên cứu. Hát nói, thơ mạng, truyện mạng còn mỏng nguồn; đầu tệp nguồn có ghi đủ các mảng như vậy.
-
-Chưa có kết quả so sánh giữa bài viết có skill và không có skill.
+Chỗ nào trong hồ sơ có dấu ◇ là hiểu biết chung, chưa dò lại với nghiên cứu nào, xin đừng trích như kết quả nghiên cứu.
 
 Nhờ viết lối Thạch Lam thì được một truyện *theo văn phong* Thạch Lam. Khi đăng, xin ghi đúng như thế, đừng để người đọc tưởng là văn của ông.
 
